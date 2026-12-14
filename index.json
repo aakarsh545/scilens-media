@@ -968,6 +968,78 @@
    "bytes": 283535,
    "width": 1080,
    "height": 1920
+  },
+  {
+   "path": "app-screens/older-website/evidence-desktop.png",
+   "section": "app-screens",
+   "bytes": 99344,
+   "width": 1440,
+   "height": 900,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "app-screens/older-website/home-desktop.png",
+   "section": "app-screens",
+   "bytes": 668253,
+   "width": 1440,
+   "height": 900,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "app-screens/older-website/home-mobile.png",
+   "section": "app-screens",
+   "bytes": 208305,
+   "width": 390,
+   "height": 844,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "app-screens/older-website/pricing-desktop.png",
+   "section": "app-screens",
+   "bytes": 118046,
+   "width": 1440,
+   "height": 900,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "app-screens/older-website/report-desktop.png",
+   "section": "app-screens",
+   "bytes": 530768,
+   "width": 1440,
+   "height": 900,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "store/older/feature-background.png",
+   "section": "store",
+   "bytes": 1965331,
+   "width": 1796,
+   "height": 876,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "store/older/phone-01-home.png",
+   "section": "store",
+   "bytes": 604767,
+   "width": 1080,
+   "height": 1920,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "store/older/phone-02-explore.png",
+   "section": "store",
+   "bytes": 517942,
+   "width": 1080,
+   "height": 1920,
+   "note": "older design, before the December 2026 redesign"
+  },
+  {
+   "path": "store/older/phone-02-sample-reports.png",
+   "section": "store",
+   "bytes": 144035,
+   "width": 1080,
+   "height": 1920,
+   "note": "older design, before the December 2026 redesign"
   }
  ]
 }

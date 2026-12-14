@@ -19,6 +19,8 @@ Load any file as:
 - `video/`: the logo reveal.
 - `posts/`: finished Instagram posts.
 
+- app-screens/older-website/ and store/older/: the site and Play images from before the December 2026 redesign. Fine for "then and now" posts; prefer the current ones otherwise.
+
 ## Rules
 
 - Pexels photos (pool, cold glass, truss bridge, leaf) need no credit.
