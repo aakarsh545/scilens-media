@@ -1,0 +1,4149 @@
+[
+ {
+  "id": "why-truss-bridges-use-triangles",
+  "title": "Why truss bridges use triangles",
+  "question": "Why do truss bridges use so many triangles?",
+  "summary": "A truss uses connected triangles to keep its geometry stable and route loads through members that are mainly stretched or compressed.",
+  "topic": "Forces and fields",
+  "image": "photos/truss-bridge.webp",
+  "imageAlt": "Side view of a long steel truss bridge with repeating triangular members over a river",
+  "kind": "real photo",
+  "credit": {
+   "title": "Impressive Steel Bridge Over River in Jiujiang",
+   "author": "Hao Liang",
+   "source": "Pexels",
+   "sourceUrl": "https://www.pexels.com/photo/impressive-steel-bridge-over-river-in-jiujiang-34216544/",
+   "license": "Pexels License",
+   "licenseUrl": "https://www.pexels.com/license/"
+  },
+  "pins": [
+   {
+    "x": 0.4,
+    "y": 0.36
+   },
+   {
+    "x": 0.24,
+    "y": 0.3
+   },
+   {
+    "x": 0.18,
+    "y": 0.52
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Triangles are geometrically stable: they cannot change shape unless one of their sides changes length. That lets a truss guide a load through members that mainly pull or push.",
+    "observations": [
+     "Repeating triangles run along the side of the bridge.",
+     "Straight diagonal members meet the horizontal members at a series of joints."
+    ],
+    "mechanism": [
+     "Weight from the deck and people enters the truss at connected joints.",
+     "The triangular members share that load as tension and compression, then pass it toward the supports and ground."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Where the load is placed",
+     "Thickness and material of each member"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows the truss geometry but cannot measure force in any individual member."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Trace one load path",
+     "instruction": "Choose a point on the deck and trace a possible route through a joint, a diagonal member, and finally a support. Notice how several triangles share the work.",
+     "safety_note": "Observe bridges from a public path. Do not climb barriers or structural members."
+    }
+   },
+   "balanced": {
+    "core_principle": "A triangle cannot rack into a new shape while all three side lengths stay fixed. In a well-designed truss, that stability turns much of the bridge's bending problem into axial tension and compression inside individual members.",
+    "observations": [
+     "Repeating triangles run along the side of the bridge.",
+     "Straight diagonal members meet the horizontal members at a series of joints.",
+     "The truss outlines deep triangular spaces beneath the deck near the nearest pier."
+    ],
+    "mechanism": [
+     "The bridge's weight and moving loads push downward on the deck.",
+     "Floor beams deliver those loads to joints in the truss.",
+     "Triangles constrain how the joints can move, so members become stretched in tension or squeezed in compression instead of simply folding sideways.",
+     "The connected force paths end at the supports, which transfer the load into the abutments and ground."
+    ],
+    "equations": [
+     {
+      "latex": "\\sigma=\\frac{F}{A}",
+      "meaning": "A member's axial stress equals the tension or compression force divided by its cross-sectional area.",
+      "variables": [
+       {
+        "symbol": "\\sigma",
+        "meaning": "Axial stress",
+        "unit": "Pa"
+       },
+       {
+        "symbol": "F",
+        "meaning": "Member force",
+        "unit": "N"
+       },
+       {
+        "symbol": "A",
+        "meaning": "Cross-sectional area",
+        "unit": "m^2"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Load position and size",
+     "Truss depth and span",
+     "Member cross-sectional area",
+     "Connection stiffness"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The viewpoint leaves some members and connections hidden.",
+      "Appearance alone cannot identify the exact force direction or safety margin of each member."
+     ],
+     "alternative_interpretations": [
+      "Some visible diagonals may mainly resist wind or side-to-side motion rather than vertical traffic loads."
+     ]
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Trace one load path",
+     "instruction": "Choose a point on the deck and trace a possible route through a joint, a diagonal member, and finally a support. Notice how several triangles share the work.",
+     "safety_note": "Observe bridges from a public path. Do not climb barriers or structural members."
+    }
+   },
+   "in_depth": {
+    "core_principle": "A triangle cannot change shape without changing the length of one of its sides. In an ideal truss, that geometric stability lets loads travel through slender members mainly as axial tension or compression instead of large bending forces.",
+    "observations": [
+     "Repeating triangles run along the side of the bridge.",
+     "Straight diagonal members meet the horizontal members at a series of joints.",
+     "The truss outlines deep triangular spaces beneath the deck near the nearest pier."
+    ],
+    "mechanism": [
+     "People, the deck, and the bridge's own weight create downward loads. Engineers model many of those loads as entering the truss at its joints, called panel points.",
+     "A four-sided frame can rack into a slanted shape while its side lengths stay almost unchanged. Adding a diagonal divides it into triangles, so a shape change must stretch or shorten a member.",
+     "Each truss member then helps carry the load by pulling in tension or pushing in compression. Which member does which depends on the truss geometry, supports, and exact loading position.",
+     "The connected members deliver the forces to the bridge supports, whose reactions transfer the load into abutments and the ground."
+    ],
+    "equations": [
+     {
+      "latex": "\\sigma = \\frac{F}{A}",
+      "meaning": "Axial stress is the member force divided by its cross-sectional area. It helps an engineer compare the internal force with what the material can safely carry.",
+      "variables": [
+       {
+        "symbol": "\\sigma",
+        "meaning": "Axial stress",
+        "unit": "Pa"
+       },
+       {
+        "symbol": "F",
+        "meaning": "Tension or compression force in the member",
+        "unit": "N"
+       },
+       {
+        "symbol": "A",
+        "meaning": "Cross-sectional area of the member",
+        "unit": "m^2"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Bridge span and truss depth",
+     "Member cross-sectional area and steel grade",
+     "Connection stiffness and joint details",
+     "Position and size of live loads",
+     "Wind, vibration, corrosion, and fatigue",
+     "Buckling resistance of compressed members"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows the bridge geometry from one angle and leaves some connections hidden.",
+      "The direction and magnitude of force in each member cannot be determined from appearance alone."
+     ],
+     "alternative_interpretations": [
+      "Some visible members may brace against wind or out-of-plane motion rather than carry the main vertical load."
+     ]
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Trace one load path",
+     "instruction": "Choose a point on the deck and trace a possible route through a joint, a diagonal member, and finally a support. Notice how several triangles share the work.",
+     "safety_note": "Observe bridges from a public path. Do not climb barriers or structural members."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/why-truss-bridges-use-triangles"
+ },
+ {
+  "id": "why-cut-apples-turn-brown",
+  "title": "Why cut apples turn brown",
+  "question": "Why does a cut apple slowly turn brown?",
+  "summary": "Cutting damages apple cells, allowing oxygen and the enzyme polyphenol oxidase to help turn natural phenolic compounds into brown pigments.",
+  "topic": "Chemistry and life",
+  "image": "photos/apple-browning.webp",
+  "imageAlt": "Cut apple and slices showing pale flesh progressing to brown surfaces",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.86,
+    "y": 0.53
+   },
+   {
+    "x": 0.62,
+    "y": 0.52
+   },
+   {
+    "x": 0.19,
+    "y": 0.6
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Cutting breaks apple cells and lets oxygen meet an enzyme called polyphenol oxidase. The enzyme helps create reactive compounds that join into brown pigments.",
+    "observations": [
+     "The freshly cut apple flesh changes from pale cream to brown.",
+     "The change is strongest on the wet surfaces exposed to air."
+    ],
+    "mechanism": [
+     "A cut mixes substances that were kept apart inside intact cells and exposes them to oxygen.",
+     "The enzyme speeds oxidation, and later reactions build the visible brown color on the surface."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Time since cutting",
+     "Temperature and acidity"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The illustration shows a color sequence but does not provide measured times or reaction rates."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare simple treatments",
+     "instruction": "With an adult handling the knife, place equal apple slices on labeled plates. Leave one untreated, coat one with water, and coat one with lemon juice. Compare their color at the same intervals.",
+     "safety_note": "An adult should cut the apple. Check for food allergies and do not eat samples left out for a long time."
+    }
+   },
+   "balanced": {
+    "core_principle": "Cell damage brings oxygen, phenolic compounds, and polyphenol oxidase together. PPO catalyzes oxidation into quinones, which continue reacting to form larger brown pigments.",
+    "observations": [
+     "The slices progress from pale flesh to increasingly brown exposed surfaces.",
+     "Browning appears where cutting damaged cells and opened the tissue to air.",
+     "The colored skin changes much less than the freshly exposed interior."
+    ],
+    "mechanism": [
+     "Intact cell compartments normally keep much of the enzyme and its reactants separated.",
+     "Cutting ruptures those compartments while oxygen dissolves into the moist surface.",
+     "PPO accelerates conversion of natural phenolic molecules into reactive quinones without being consumed.",
+     "The quinones combine through later reactions, so pigment accumulates and the surface darkens with time."
+    ],
+    "equations": [
+     {
+      "latex": "\\text{phenols}+O_2\\xrightarrow{\\mathrm{PPO}}\\text{quinones}\\rightarrow\\text{brown pigments}",
+      "meaning": "This pathway summarizes the enzyme-assisted oxidation and the pigment-forming reactions that follow it.",
+      "variables": []
+     }
+    ],
+    "hidden_variables": [
+     "Apple variety",
+     "Temperature",
+     "Available oxygen",
+     "Surface acidity"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image is a teaching illustration rather than a timed controlled experiment.",
+      "Color alone cannot reveal the apple variety or any treatment applied to a slice."
+     ],
+     "alternative_interpretations": [
+      "Bruising, drying, or camera white balance can also make a real slice look darker."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare simple treatments",
+     "instruction": "With an adult handling the knife, place equal apple slices on labeled plates. Leave one untreated, coat one with water, and coat one with lemon juice. Compare their color at the same intervals.",
+     "safety_note": "An adult should cut the apple. Check for food allergies and do not eat samples left out for a long time."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Cutting breaks open apple cells and brings polyphenol oxidase, phenolic compounds, and oxygen together. The enzyme speeds oxidation reactions that form reactive quinones, which then participate in reactions that create brown pigments.",
+    "observations": [
+     "The exposed flesh ranges from pale cream to increasingly brown across the slices.",
+     "Browning appears mainly on cut surfaces, where cells have been damaged and exposed to air.",
+     "The colored skin changes much less than the freshly exposed flesh in this sequence."
+    ],
+    "mechanism": [
+     "Inside an intact apple, cell structures keep many reactants separated. A cut or bruise disrupts those structures.",
+     "Oxygen from the air reaches the wet cut surface while polyphenol oxidase, often shortened to PPO, contacts naturally occurring phenolic compounds.",
+     "PPO catalyzes the oxidation of those compounds into quinones. The enzyme speeds the reaction without being consumed by it.",
+     "The quinones continue reacting and form larger colored products, so the surface becomes visibly brown over time."
+    ],
+    "equations": [
+     {
+      "latex": "\\text{phenolic compounds} + O_2 \\xrightarrow{\\mathrm{PPO}} \\text{quinones} \\rightarrow \\text{brown pigments}",
+      "meaning": "This is a pathway summary rather than one balanced chemical equation: PPO assists oxygen-driven oxidation, followed by additional pigment-forming reactions.",
+      "variables": []
+     }
+    ],
+    "hidden_variables": [
+     "Apple variety and ripeness",
+     "Available oxygen at the surface",
+     "Temperature and time since cutting",
+     "Acidity of any treatment",
+     "Amount of tissue damage",
+     "Natural PPO and phenolic concentrations"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image is a generated time-sequence illustration, not a controlled experiment with measured elapsed times.",
+      "Color alone cannot identify the exact apple variety, treatment, or reaction rate."
+     ],
+     "alternative_interpretations": [
+      "Darkening on a real slice could also be affected by bruising, drying, lighting, or camera white balance."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare simple treatments",
+     "instruction": "With an adult handling the knife, place equal apple slices on labeled plates. Leave one untreated, coat one with water, and coat one with lemon juice. Compare their color at the same intervals.",
+     "safety_note": "An adult should cut the apple. Check for food allergies and do not eat samples left out for a long time."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/why-cut-apples-turn-brown"
+ },
+ {
+  "id": "how-leaves-pull-water-upward",
+  "title": "How leaves pull water upward",
+  "question": "How can a leaf help pull water upward through a plant?",
+  "summary": "When water evaporates inside leaves and exits through stomata, it helps create tension that pulls a connected column of water upward through xylem.",
+  "topic": "Chemistry and life",
+  "image": "photos/leaf-transpiration.webp",
+  "imageAlt": "Close-up of a green leaf with a thick yellow-green vein and a mesh of smaller branches",
+  "kind": "real photo",
+  "credit": {
+   "title": "Close-up of Green Leaf Showing Detailed Veins",
+   "author": "Michael Markhof",
+   "source": "Pexels",
+   "sourceUrl": "https://www.pexels.com/photo/close-up-of-green-leaf-showing-detailed-veins-35976124/",
+   "license": "Pexels License",
+   "licenseUrl": "https://www.pexels.com/license/"
+  },
+  "pins": [
+   {
+    "x": 0.56,
+    "y": 0.47
+   },
+   {
+    "x": 0.82,
+    "y": 0.38
+   },
+   {
+    "x": 0.3,
+    "y": 0.8
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Water evaporating inside a leaf helps pull a connected column of water upward through tiny tubes called xylem. Cohesion keeps the water molecules linked as the pull travels down the plant.",
+    "observations": [
+     "A thick yellow-green vein crosses the leaf diagonally.",
+     "Smaller veins branch from it across the darker green surface."
+    ],
+    "mechanism": [
+     "Water vapor leaves through microscopic pores in the leaf, lowering pressure in its water-carrying tissue.",
+     "That tension pulls replacement water upward through xylem from the roots toward the leaf."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Humidity around the leaf",
+     "How open the stomata are"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The veins are visible, but the microscopic stomata and moving water cannot be seen in this image."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Collect water from a leafy shoot",
+     "instruction": "Loosely place a clear bag around a few leaves on a well-watered plant and secure it around the stem. Keep the plant out of intense direct sun, then compare the inside of the bag after an hour or two.",
+     "safety_note": "Do not leave a bag on a plant in strong sun, where trapped heat can damage the leaves."
+    }
+   },
+   "balanced": {
+    "core_principle": "Evaporation from moist cells and diffusion through stomata create negative pressure in leaf xylem. Cohesion between water molecules and adhesion to xylem walls transmit that tension through a continuous water column.",
+    "observations": [
+     "A thick yellow-green vein crosses the leaf diagonally.",
+     "Smaller veins branch from it across the darker green surface.",
+     "Finer lines link the smaller veins into an irregular mesh."
+    ],
+    "mechanism": [
+     "Roots absorb water, which enters the plant's xylem vessels.",
+     "Water evaporates from moist cell surfaces into air spaces inside the leaf.",
+     "Vapor diffuses out through stomata, lowering the water potential and pressure in nearby xylem.",
+     "Cohesion and adhesion allow that tension to pull replacement water upward against gravity."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Humidity",
+     "Air temperature",
+     "Wind speed",
+     "Stomatal opening"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph cannot directly show microscopic stomata or internal xylem flow.",
+      "The vein pattern cannot establish the rate of transpiration."
+     ],
+     "alternative_interpretations": [
+      "Lighting can change how clearly different branches of the vein network stand out."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Collect water from a leafy shoot",
+     "instruction": "Loosely place a clear bag around a few leaves on a well-watered plant and secure it around the stem. Keep the plant out of intense direct sun, then compare the inside of the bag after an hour or two.",
+     "safety_note": "Do not leave a bag on a plant in strong sun, where trapped heat can damage the leaves."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Evaporation from moist cell surfaces inside a leaf and diffusion of water vapor through stomata create tension in the plant's water-conducting xylem. Cohesion between water molecules helps that tension pull a continuous water column upward.",
+    "observations": [
+     "A thick yellow-green vein crosses the leaf diagonally.",
+     "Smaller veins branch from it across the darker green surface.",
+     "Finer lines link the smaller veins into an irregular mesh."
+    ],
+    "mechanism": [
+     "Roots absorb water from the soil, and the water enters xylem, the tissue that conducts water and dissolved minerals upward.",
+     "Inside a leaf, water evaporates from moist cell surfaces into air spaces. Water vapor then diffuses out through microscopic pores called stomata.",
+     "That water loss lowers pressure in the leaf xylem. Because water molecules cohere to one another and adhere to xylem walls, the tension can be transmitted down the continuous water column.",
+     "Water is pulled upward to replace what was lost. Guard cells adjust stomatal openings, balancing carbon-dioxide intake for photosynthesis against water conservation."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Humidity and air temperature",
+     "Wind speed around the leaf",
+     "Light level and stomatal opening",
+     "Soil moisture and root health",
+     "Plant species and leaf area",
+     "Continuity of the xylem water column"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows the vein pattern, but individual stomata and movement inside xylem are too small or internal to see.",
+      "The vein pattern alone cannot establish whether transpiration was occurring when the photo was taken."
+     ],
+     "alternative_interpretations": [
+      "Lighting can make some veins stand out more than others and does not show which vessels are carrying water."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Collect water from a leafy shoot",
+     "instruction": "Loosely place a clear bag around a few leaves on a well-watered plant and secure it around the stem. Keep the plant out of intense direct sun, then compare the inside of the bag after an hour or two.",
+     "safety_note": "Do not leave a bag on a plant in strong sun, where trapped heat can damage the leaves."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/how-leaves-pull-water-upward"
+ },
+ {
+  "id": "pencil-refraction",
+  "title": "Why the pencil looks bent",
+  "question": "The pencil is straight. Why does the water make it look broken?",
+  "summary": "Refraction redirects light at the boundaries between water, glass, and air.",
+  "topic": "Light",
+  "image": "photos/pencil-refraction.webp",
+  "imageAlt": "Wooden pencil partly submerged in a clear glass of water and appearing displaced at the water surface",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.245,
+    "y": 0.25
+   },
+   {
+    "x": 0.35,
+    "y": 0.58
+   },
+   {
+    "x": 0.29,
+    "y": 0.39
+   },
+   {
+    "x": 0.44,
+    "y": 0.7
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Light bends when it passes from water into air. Your brain assumes the arriving light travelled straight, so it places the underwater pencil in the wrong position.",
+    "observations": [
+     "The pencil looks displaced exactly where it enters the water.",
+     "The sections above and below the surface are each straight but do not visually line up."
+    ],
+    "mechanism": [
+     "Light from the submerged pencil changes direction as it leaves the water and glass.",
+     "Your eyes trace those rays backward, creating a shifted virtual image even though the pencil is still straight."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Viewing angle",
+     "Water depth"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image clearly demonstrates refraction but is not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Change your viewing angle",
+     "instruction": "Keep the glass still and move your eyes slowly from directly in front to one side. Compare how the apparent bend changes, then sketch the direction from the pencil to your eye.",
+     "safety_note": "Use an unbroken glass on a stable surface and keep water away from electronics."
+    }
+   },
+   "balanced": {
+    "core_principle": "Different refractive indices make light change direction at water-glass-air boundaries. The eye interprets those redirected rays as if they had continued straight, producing a virtual image of the submerged pencil.",
+    "observations": [
+     "The pencil appears to jump sideways at the water surface.",
+     "The underwater section appears shallower and does not align with the part in air.",
+     "The curved glass adds visible magnification near its outer edges."
+    ],
+    "mechanism": [
+     "Light reflected by the pencil travels through water toward the wall of the glass.",
+     "Its direction changes at each material boundary according to the difference in refractive index.",
+     "The redirected rays enter the eye from angles that do not point back to the pencil's true position.",
+     "The brain extends them backward in straight lines, so the underwater section appears shifted and shallower."
+    ],
+    "equations": [
+     {
+      "latex": "n_1\\sin(\\theta_1)=n_2\\sin(\\theta_2)",
+      "meaning": "Snell's law relates the angle of a light ray before and after it crosses a boundary.",
+      "variables": [
+       {
+        "symbol": "n_1, n_2",
+        "meaning": "Refractive indices of the two materials",
+        "unit": null
+       },
+       {
+        "symbol": "\\theta_1",
+        "meaning": "Angle of incidence measured from the normal",
+        "unit": "degrees"
+       },
+       {
+        "symbol": "\\theta_2",
+        "meaning": "Angle of refraction measured from the normal",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Viewing angle",
+     "Water depth",
+     "Glass curvature",
+     "Refractive index"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image is generated rather than measured.",
+      "The curved wall creates extra lens-like refraction beyond the flat water surface."
+     ],
+     "alternative_interpretations": [
+      "Camera perspective contributes a smaller apparent displacement."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Change your viewing angle",
+     "instruction": "Keep the glass still and move your eyes slowly from directly in front to one side. Compare how the apparent bend changes, then sketch the direction from the pencil to your eye.",
+     "safety_note": "Use an unbroken glass on a stable surface and keep water away from electronics."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Light changes direction when it crosses between materials in which it travels at different speeds. Your visual system traces the refracted rays backward in straight lines, so the underwater part of the pencil appears to come from a shifted position.",
+    "observations": [
+     "The pencil follows one straight path in air but appears displaced where it enters the water.",
+     "The underwater section appears closer to the viewer and does not line up with the section above the surface.",
+     "The strongest apparent bend occurs at the boundary between air and water.",
+     "The curved glass slightly magnifies and distorts the submerged section near its edges."
+    ],
+    "mechanism": [
+     "Light reflected from the submerged pencil travels through water toward the glass and then into air.",
+     "At each boundary, a ray changes direction because water, glass, and air have different refractive indices.",
+     "Rays entering a less optically dense material bend away from the normal, changing the direction from which they reach the eye.",
+     "Your visual system normally assumes that light travelled in a straight line through one material.",
+     "Tracing the redirected rays backward creates a virtual image of the submerged pencil at a shallower, shifted position.",
+     "The curved glass adds lens-like distortion, but the pencil itself remains straight throughout the observation."
+    ],
+    "equations": [
+     {
+      "latex": "n_1\\sin(\\theta_1)=n_2\\sin(\\theta_2)",
+      "meaning": "Snell's law relates the angle of a light ray before and after it crosses a boundary.",
+      "variables": [
+       {
+        "symbol": "n_1, n_2",
+        "meaning": "Refractive indices of the two materials",
+        "unit": null
+       },
+       {
+        "symbol": "\\theta_1",
+        "meaning": "Angle of incidence measured from the normal",
+        "unit": "degrees"
+       },
+       {
+        "symbol": "\\theta_2",
+        "meaning": "Angle of refraction measured from the normal",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Viewing angle",
+     "Water depth",
+     "Curvature and thickness of the glass",
+     "Refractive index of each material",
+     "Pencil position relative to the glass",
+     "Camera lens distortion"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The generated teaching image is not a calibrated optical measurement.",
+      "The curved glass adds extra refraction, so the apparent shift cannot be calculated from the water surface alone."
+     ],
+     "alternative_interpretations": [
+      "Some displacement comes from the curved glass wall and camera perspective as well as the water-air boundary."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Change your viewing angle",
+     "instruction": "Keep the glass still and move your eyes slowly from directly in front to one side. Compare how the apparent bend changes, then sketch the direction from the pencil to your eye.",
+     "safety_note": "Use an unbroken glass on a stable surface and keep water away from electronics."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/pencil-refraction"
+ },
+ {
+  "id": "soap-film-interference",
+  "title": "Colors in a soap film",
+  "question": "Where do all those shifting colors come from if soap is transparent?",
+  "summary": "Nanometre-scale thickness differences make reflected light waves reinforce some colors and cancel others.",
+  "topic": "Light",
+  "image": "photos/soap-film-interference.webp",
+  "imageAlt": "A single soap bubble with blue, green, and pink arcs and reflected tree branches",
+  "kind": "real photo",
+  "credit": {
+   "title": "Reflection in a soap bubble edit.jpg",
+   "author": "Brocken Inaglory (edited by Alvesgaspar)",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_in_a_soap_bubble_edit.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "pins": [
+   {
+    "x": 0.38,
+    "y": 0.27
+   },
+   {
+    "x": 0.19,
+    "y": 0.27
+   },
+   {
+    "x": 0.35,
+    "y": 0.52
+   },
+   {
+    "x": 0.3,
+    "y": 0.64
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Light reflects from both surfaces of the thin soap film. The two reflected waves overlap, strengthening some colors and cancelling others depending on the film's thickness.",
+    "observations": [
+     "Blue, green, and pink arcs are visible across the face of one soap bubble.",
+     "Magenta bands trace parts of the upper and lower rim."
+    ],
+    "mechanism": [
+     "One part of the incoming light reflects from the front of the film while another travels through it and reflects from the back.",
+     "Their tiny path difference makes selected wavelengths add together, so changing film thickness produces changing colors."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Film thickness",
+     "Viewing angle"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows the film colors at one instant and cannot provide an exact thickness."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Watch a film drain",
+     "instruction": "Stretch a soap film across a loop and hold it still against a dark background. Observe how the color bands move downward and how a dark patch develops near the top.",
+     "safety_note": "Keep soap away from eyes and electronic devices, and wipe spilled solution promptly."
+    }
+   },
+   "balanced": {
+    "core_principle": "Reflections from the front and back of a soap film recombine with a phase difference. Thickness, refractive index, and viewing angle determine which visible wavelengths interfere constructively or destructively.",
+    "observations": [
+     "Blue, green, and pink arcs are visible across the face of one soap bubble.",
+     "Magenta bands trace parts of the upper and lower rim.",
+     "A dark band separates brighter blue areas across the middle of the bubble."
+    ],
+    "mechanism": [
+     "White light reaches the outer film and splits into reflected and transmitted portions.",
+     "The transmitted portion reflects from the inner surface and travels an extra optical distance.",
+     "The two reflected waves recombine with a phase difference that depends on thickness and angle.",
+     "Constructive interference brightens selected wavelengths while destructive interference removes others, creating the visible bands."
+    ],
+    "equations": [
+     {
+      "latex": "2nt\\cos(\\theta)=m\\lambda",
+      "meaning": "A simplified constructive-interference condition relates film thickness to the wavelength reinforced in reflected light; phase reversals can shift the allowed orders.",
+      "variables": [
+       {
+        "symbol": "n",
+        "meaning": "Refractive index of the film",
+        "unit": null
+       },
+       {
+        "symbol": "t",
+        "meaning": "Film thickness",
+        "unit": "m"
+       },
+       {
+        "symbol": "\\theta",
+        "meaning": "Angle inside the film",
+        "unit": "degrees"
+       },
+       {
+        "symbol": "m",
+        "meaning": "Interference order",
+        "unit": null
+       },
+       {
+        "symbol": "\\lambda",
+        "meaning": "Wavelength of light",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Film thickness",
+     "Viewing angle",
+     "Refractive index",
+     "Drainage rate"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The film thickness can change over time, which this single exposure cannot show.",
+      "Unknown illumination and angle prevent a numerical thickness calculation."
+     ],
+     "alternative_interpretations": [
+      "Broad highlights may include reflections of the surroundings as well as thin-film interference."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Watch a film drain",
+     "instruction": "Stretch a soap film across a loop and hold it still against a dark background. Observe how the color bands move downward and how a dark patch develops near the top.",
+     "safety_note": "Keep soap away from eyes and electronic devices, and wipe spilled solution promptly."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Soap-film colors come from thin-film interference. Light reflected from the front and back surfaces of a film travels slightly different distances; the waves then reinforce some wavelengths and cancel others according to film thickness, viewing angle, and refractive index.",
+    "observations": [
+     "Blue, green, and pink arcs are visible across the face of one soap bubble.",
+     "Magenta bands trace parts of the upper and lower rim.",
+     "A dark band separates brighter blue areas across the middle of the bubble.",
+     "Branch-like silhouettes and patches of sky are reflected in the film."
+    ],
+    "mechanism": [
+     "White light reaches the outer surface of a soap film, where one portion reflects immediately.",
+     "Another portion enters the film, reflects from the inner surface, and exits after travelling an extra optical path.",
+     "Reflection at one boundary can also add a half-wavelength phase shift, changing the condition for reinforcement.",
+     "When the two reflected waves recombine, matching phases reinforce a wavelength while opposing phases cancel it.",
+     "Because the film thickness varies across a bubble, the reinforced wavelength changes from place to place and creates colored bands.",
+     "Gravity, evaporation, and liquid flow continually change the thickness, so real soap-film colors drift and may end in a dark, dangerously thin patch before bursting."
+    ],
+    "equations": [
+     {
+      "latex": "2nt\\cos(\\theta)=m\\lambda",
+      "meaning": "A simplified constructive-interference condition relates film thickness to the wavelength reinforced in reflected light; phase reversals can shift the allowed orders.",
+      "variables": [
+       {
+        "symbol": "n",
+        "meaning": "Refractive index of the film",
+        "unit": null
+       },
+       {
+        "symbol": "t",
+        "meaning": "Film thickness",
+        "unit": "m"
+       },
+       {
+        "symbol": "\\theta",
+        "meaning": "Angle inside the film",
+        "unit": "degrees"
+       },
+       {
+        "symbol": "m",
+        "meaning": "Interference order",
+        "unit": null
+       },
+       {
+        "symbol": "\\lambda",
+        "meaning": "Wavelength of light",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Local film thickness",
+     "Viewing and illumination angle",
+     "Refractive index of the soap solution",
+     "Light spectrum",
+     "Drainage and evaporation rate",
+     "Curvature of the bubble surface"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph captures one pattern at one instant and cannot show how it developed.",
+      "Unknown lighting spectrum and viewing angle prevent assigning one thickness to each visible color."
+     ],
+     "alternative_interpretations": [
+      "The reflected sky and branches also affect the brightness and color seen through the film."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Watch a film drain",
+     "instruction": "Stretch a soap film across a loop and hold it still against a dark background. Observe how the color bands move downward and how a dark patch develops near the top.",
+     "safety_note": "Keep soap away from eyes and electronic devices, and wipe spilled solution promptly."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/soap-film-interference"
+ },
+ {
+  "id": "static-balloon",
+  "title": "A balloon lifts paper",
+  "question": "How can a balloon pull neutral paper upward without glue?",
+  "summary": "A rubbed balloon's electric field polarizes neutral paper and creates a short-range electrostatic attraction.",
+  "topic": "Forces and fields",
+  "image": "photos/static-balloon.webp",
+  "imageAlt": "Blue balloon attracting small pieces of white tissue paper after being rubbed",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.56,
+    "y": 0.62
+   },
+   null,
+   {
+    "x": 0.5,
+    "y": 0.46
+   },
+   {
+    "x": 0.61,
+    "y": 0.48
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Rubbing transfers electric charge to the balloon. Its electric field shifts charges slightly inside neutral paper, making the nearer side attract more strongly than the farther side repels.",
+    "observations": [
+     "Light paper pieces rise toward the balloon before touching it.",
+     "The effect is strongest close to the area of the balloon that was rubbed."
+    ],
+    "mechanism": [
+     "Rubbing moves electrons between the balloon and another material, leaving the rubber charged.",
+     "That charge polarizes nearby paper and produces enough electrostatic attraction to lift very light pieces against gravity."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Humidity",
+     "Distance to the paper"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The picture shows the attraction but does not measure charge or exclude a small contribution from airflow."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare dry and humid air",
+     "instruction": "Rub the same balloon the same number of times, then test how far away it can lift identical paper pieces on a dry day and a humid day.",
+     "safety_note": "Keep charged balloons away from sensitive electronics and anyone with a severe latex allergy."
+    }
+   },
+   "balanced": {
+    "core_principle": "The triboelectric effect leaves excess charge on the insulating balloon. Its electric field induces charge separation in neutral paper, and the closer opposite charge experiences a stronger Coulomb attraction.",
+    "observations": [
+     "Paper fragments rise toward the rubbed balloon against gravity.",
+     "Attraction is strongest at the closest part of the balloon.",
+     "Some pieces remain briefly attached after contact and then fall."
+    ],
+    "mechanism": [
+     "Repeated contact and separation transfer electrons between the rubbing materials.",
+     "Insulating rubber retains much of the transferred charge near the rubbed region.",
+     "The field shifts electrons slightly inside each neutral paper piece and polarizes it.",
+     "Because force increases rapidly at short distance, attraction on the nearer side exceeds repulsion on the farther side."
+    ],
+    "equations": [
+     {
+      "latex": "F=k\\frac{|q_1q_2|}{r^2}",
+      "meaning": "Coulomb's law shows how electric force grows with charge and falls rapidly with distance; polarized paper has a distributed induced charge, so this is a useful approximation rather than a full model.",
+      "variables": [
+       {
+        "symbol": "F",
+        "meaning": "Electric force",
+        "unit": "N"
+       },
+       {
+        "symbol": "k",
+        "meaning": "Coulomb constant",
+        "unit": "N m^2/C^2"
+       },
+       {
+        "symbol": "q_1, q_2",
+        "meaning": "Interacting charges",
+        "unit": "C"
+       },
+       {
+        "symbol": "r",
+        "meaning": "Separation",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Rubbing materials",
+     "Humidity",
+     "Rubbing pressure",
+     "Paper mass"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The exact sign and amount of charge cannot be read from the image.",
+      "A moving balloon can produce a small airflow that should be controlled in a real test."
+     ],
+     "alternative_interpretations": [
+      "Air movement may lift the lightest pieces briefly, but it does not explain stationary long-range attraction."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare dry and humid air",
+     "instruction": "Rub the same balloon the same number of times, then test how far away it can lift identical paper pieces on a dry day and a humid day.",
+     "safety_note": "Keep charged balloons away from sensitive electronics and anyone with a severe latex allergy."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Rubbing can transfer electrons between materials and leave a balloon electrically charged. Its electric field polarizes neutral paper, shifting charges slightly so the nearer side has an effective opposite charge and experiences a stronger attraction than the farther side's repulsion.",
+    "observations": [
+     "Small tissue-paper pieces rise from the surface toward a blue balloon without touching a hand.",
+     "The balloon is shown immediately after being rubbed on hair or fabric.",
+     "The lightweight pieces cluster most strongly near the closest part of the balloon.",
+     "Some pieces can remain attached briefly after contact before falling away."
+    ],
+    "mechanism": [
+     "Contact and separation between the balloon and hair or fabric transfer electrons according to the materials' electron affinities.",
+     "The insulating rubber holds the excess charge in a localized region instead of letting it flow away immediately.",
+     "The balloon's electric field acts on charges inside a nearby neutral paper piece.",
+     "Electrons in the paper shift slightly, creating an induced separation of charge called polarization.",
+     "The oppositely influenced side is closer to the balloon, so its attraction is stronger than the repulsion on the farther side.",
+     "Contact can transfer charge to a piece of paper; once its charge becomes similar to the balloon's, it may be repelled or simply fall as charge leaks away through humid air."
+    ],
+    "equations": [
+     {
+      "latex": "F=k\\frac{|q_1q_2|}{r^2}",
+      "meaning": "Coulomb's law shows how electric force grows with charge and falls rapidly with distance; polarized paper has a distributed induced charge, so this is a useful approximation rather than a full model.",
+      "variables": [
+       {
+        "symbol": "F",
+        "meaning": "Electric force",
+        "unit": "N"
+       },
+       {
+        "symbol": "k",
+        "meaning": "Coulomb constant",
+        "unit": "N m^2/C^2"
+       },
+       {
+        "symbol": "q_1, q_2",
+        "meaning": "Interacting charges",
+        "unit": "C"
+       },
+       {
+        "symbol": "r",
+        "meaning": "Separation",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Materials being rubbed",
+     "Humidity",
+     "Number and pressure of rubbing strokes",
+     "Distance from balloon to paper",
+     "Mass and area of each paper piece",
+     "Charge leakage through hands and nearby conductors"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image does not measure the balloon's charge or prove which material gained electrons.",
+      "Air currents and motion of the balloon can assist the lightest pieces, although they do not explain sustained attraction."
+     ],
+     "alternative_interpretations": [
+      "A moving balloon could create a small airflow, so a controlled test should hold it still near the paper."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare dry and humid air",
+     "instruction": "Rub the same balloon the same number of times, then test how far away it can lift identical paper pieces on a dry day and a humid day.",
+     "safety_note": "Keep charged balloons away from sensitive electronics and anyone with a severe latex allergy."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/static-balloon"
+ },
+ {
+  "id": "salt-melting-ice",
+  "title": "Salt makes ice melt",
+  "question": "Why does adding salt melt ice and sometimes make the mixture colder?",
+  "summary": "Dissolved salt creates brine with a lower freezing point, shifting the ice-water equilibrium toward melting.",
+  "topic": "Water and heat",
+  "image": "photos/salt-melting-ice.webp",
+  "imageAlt": "Salt crystals on one ice cube with extra meltwater beside an untreated comparison cube",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.27,
+    "y": 0.22
+   },
+   {
+    "x": 0.22,
+    "y": 0.78
+   },
+   {
+    "x": 0.33,
+    "y": 0.48
+   },
+   null
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Salt dissolves in the thin water layer on ice and lowers its freezing point. At the same temperature, that salty water stays liquid, so more ice must melt.",
+    "observations": [
+     "The salted ice cube sits in more meltwater than the untreated cube.",
+     "Pits form where salt crystals touch the ice surface."
+    ],
+    "mechanism": [
+     "Salt dissolves into surface water and creates brine.",
+     "The brine's freezing point is below 0 degrees Celsius, so nearby ice melts and absorbs heat from the surroundings."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Amount of salt",
+     "Starting temperature of the ice"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image does not show the temperature, salt amount, or elapsed time needed to measure the effect."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Measure the temperature drop",
+     "instruction": "Place equal ice cubes in two cups, add a measured spoon of salt to one, and record both temperatures and meltwater amounts at equal time intervals.",
+     "safety_note": "Do not taste laboratory samples, and wipe meltwater promptly to prevent slips."
+    }
+   },
+   "balanced": {
+    "core_principle": "Dissolved ions lower liquid water's chemical potential and depress its freezing point. The salted surface therefore melts at a temperature where pure ice and water could otherwise coexist.",
+    "observations": [
+     "Salt crystals are concentrated on one ice cube while the other acts as a comparison.",
+     "The salted cube has visibly more liquid water around it.",
+     "Localized pitting marks the places where salt and ice interact most strongly."
+    ],
+    "mechanism": [
+     "A microscopic mobile water layer already exists on the ice surface.",
+     "Salt dissolves into it and separates into ions, creating brine.",
+     "The brine has a lower freezing point than pure water at the same pressure.",
+     "Additional ice melts into the solution and consumes latent heat until concentration and temperature approach a new equilibrium."
+    ],
+    "equations": [
+     {
+      "latex": "\\Delta T_f=iK_fm",
+      "meaning": "For dilute solutions, freezing-point depression grows with the number of dissolved particles and the solution's molality.",
+      "variables": [
+       {
+        "symbol": "\\Delta T_f",
+        "meaning": "Decrease in freezing point",
+        "unit": "K"
+       },
+       {
+        "symbol": "i",
+        "meaning": "van 't Hoff factor",
+        "unit": null
+       },
+       {
+        "symbol": "K_f",
+        "meaning": "Freezing-point-depression constant",
+        "unit": "K kg/mol"
+       },
+       {
+        "symbol": "m",
+        "meaning": "Solute molality",
+        "unit": "mol/kg"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Salt concentration",
+     "Initial ice temperature",
+     "Salt grain size",
+     "Room temperature"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The illustration provides no temperature or time series.",
+      "The comparison assumes both cubes began with the same size and temperature."
+     ],
+     "alternative_interpretations": [
+      "Uneven contact with a warm plate could add localized melting if the setup were not controlled."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Measure the temperature drop",
+     "instruction": "Place equal ice cubes in two cups, add a measured spoon of salt to one, and record both temperatures and meltwater amounts at equal time intervals.",
+     "safety_note": "Do not taste laboratory samples, and wipe meltwater promptly to prevent slips."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Dissolved salt lowers water's freezing point. A thin liquid layer on ice becomes brine, which cannot remain frozen at 0 degrees Celsius, so additional ice melts until temperature and concentration reach a new equilibrium.",
+    "observations": [
+     "Salt crystals sit on one ice cube while a nearby untreated cube remains mostly clean.",
+     "More liquid water surrounds the salted cube than the plain cube.",
+     "The salted surface looks rough and pitted where melting is concentrated.",
+     "Both cubes share the same plate and room conditions, making the salt the visible changed variable."
+    ],
+    "mechanism": [
+     "Even below the usual melting point, an ice surface has a microscopic mobile water layer.",
+     "Salt dissolves into that layer and separates into ions, creating concentrated brine.",
+     "The dissolved particles lower the chemical potential of liquid water and depress its freezing point.",
+     "At a temperature where pure water could coexist with ice, the salty liquid is now above its own freezing point.",
+     "Ice melts into the brine and absorbs latent heat from the ice, plate, and surrounding air, often cooling the mixture.",
+     "As more ice melts, the brine becomes diluted; melting slows when the solution approaches the equilibrium concentration for that temperature."
+    ],
+    "equations": [
+     {
+      "latex": "\\Delta T_f=iK_fm",
+      "meaning": "For dilute solutions, freezing-point depression grows with the number of dissolved particles and the solution's molality.",
+      "variables": [
+       {
+        "symbol": "\\Delta T_f",
+        "meaning": "Decrease in freezing point",
+        "unit": "K"
+       },
+       {
+        "symbol": "i",
+        "meaning": "van 't Hoff factor",
+        "unit": null
+       },
+       {
+        "symbol": "K_f",
+        "meaning": "Freezing-point-depression constant",
+        "unit": "K kg/mol"
+       },
+       {
+        "symbol": "m",
+        "meaning": "Solute molality",
+        "unit": "mol/kg"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Salt mass and grain size",
+     "Initial ice temperature",
+     "Type and purity of salt",
+     "Room and plate temperature",
+     "Surface area of the ice",
+     "Time since salt was added"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The illustration does not provide temperature, salt concentration, or elapsed time.",
+      "Unequal cube size or prior melting could also change the amount of surrounding water."
+     ],
+     "alternative_interpretations": [
+      "A warmer contact spot on the plate could contribute to localized melting if the setup were not controlled."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Measure the temperature drop",
+     "instruction": "Place equal ice cubes in two cups, add a measured spoon of salt to one, and record both temperatures and meltwater amounts at equal time intervals.",
+     "safety_note": "Do not taste laboratory samples, and wipe meltwater promptly to prevent slips."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/salt-melting-ice"
+ },
+ {
+  "id": "magnetic-field",
+  "title": "Iron maps a magnetic field",
+  "question": "Why do iron filings arrange themselves into smooth curves around a magnet?",
+  "summary": "The field induces tiny magnets in the filings and rotates them into local alignment, making an invisible vector pattern visible.",
+  "topic": "Forces and fields",
+  "image": "photos/magnetic-field.webp",
+  "imageAlt": "Red and green bar magnet surrounded by curved chains of iron filings",
+  "kind": "real photo",
+  "credit": {
+   "title": "Bar-magnet-iron-filings max.jpg",
+   "author": "MikeRun, Vera Wurmsdobler",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pins": [
+   {
+    "x": 0.75,
+    "y": 0.25
+   },
+   {
+    "x": 0.27,
+    "y": 0.5
+   },
+   {
+    "x": 0.5,
+    "y": 0.68
+   },
+   {
+    "x": 0.08,
+    "y": 0.88
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "The magnet creates a field around it. Each iron filing becomes a tiny temporary magnet and rotates to point along the local field, so many filings trace the field's shape.",
+    "observations": [
+     "Iron filings form curved chains around both ends of a rectangular bar magnet.",
+     "The pattern crowds together next to the short ends of the bar."
+    ],
+    "mechanism": [
+     "The bar magnet's aligned domains produce a magnetic field in the surrounding space.",
+     "That field magnetizes and turns the filings, which link end-to-end into visible curves."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Magnet strength",
+     "Distance from the poles"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The filings reveal direction qualitatively but do not measure the field strength precisely."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Map the field with a compass",
+     "instruction": "Place a sheet of paper over a bar magnet and move a small compass through a grid of positions. Draw an arrow in the direction the needle points at each location.",
+     "safety_note": "Keep strong magnets away from medical implants, magnetic cards, and sensitive electronics."
+    }
+   },
+   "balanced": {
+    "core_principle": "A bar magnet produces a vector field. The field induces magnetic dipoles in nearby iron and exerts torque that aligns each filing with the local direction; chain density gives a qualitative clue to field gradients.",
+    "observations": [
+     "Iron filings form curved chains around both ends of a rectangular bar magnet.",
+     "The pattern crowds together next to the short ends of the bar.",
+     "Along the long sides, many of the chains run roughly parallel to the bar before fanning outward."
+    ],
+    "mechanism": [
+     "Aligned domains give the bar magnet a net dipole moment.",
+     "Its field magnetizes each nearby iron filing.",
+     "A misaligned induced dipole experiences a torque that rotates it toward the local field.",
+     "Neighboring filings attract end-to-end and assemble into chains, making the three-dimensional field visible in one surface plane."
+    ],
+    "equations": [
+     {
+      "latex": "\\tau=\\mu B\\sin(\\theta)",
+      "meaning": "A magnetic dipole in a field experiences a torque that tends to align it with the field.",
+      "variables": [
+       {
+        "symbol": "\\tau",
+        "meaning": "Magnetic torque",
+        "unit": "N m"
+       },
+       {
+        "symbol": "\\mu",
+        "meaning": "Magnetic dipole moment",
+        "unit": "A m^2"
+       },
+       {
+        "symbol": "B",
+        "meaning": "Magnetic flux density",
+        "unit": "T"
+       },
+       {
+        "symbol": "\\theta",
+        "meaning": "Angle between the dipole and field",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Magnet strength",
+     "Filing size",
+     "Surface friction",
+     "Nearby magnetic materials"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "Filing density is not a calibrated field-strength measurement.",
+      "The surface shows only a two-dimensional slice through a three-dimensional field."
+     ],
+     "alternative_interpretations": [
+      "Uneven sprinkling or vibration can locally distort the apparent pattern."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Map the field with a compass",
+     "instruction": "Place a sheet of paper over a bar magnet and move a small compass through a grid of positions. Draw an arrow in the direction the needle points at each location.",
+     "safety_note": "Keep strong magnets away from medical implants, magnetic cards, and sensitive electronics."
+    }
+   },
+   "in_depth": {
+    "core_principle": "A bar magnet creates a vector magnetic field in the space around it. Each iron filing becomes a temporary induced magnet and rotates until its magnetic moment aligns with the local field, so many filings reveal the field's direction and relative strength.",
+    "observations": [
+     "Iron filings form curved chains around both ends of a rectangular bar magnet.",
+     "The pattern crowds together next to the short ends of the bar.",
+     "Along the long sides, many of the chains run roughly parallel to the bar before fanning outward.",
+     "The gaps between chains are larger farther from the short ends of the magnet."
+    ],
+    "mechanism": [
+     "Aligned microscopic magnetic domains inside the bar magnet produce a net magnetic dipole moment.",
+     "That dipole creates a magnetic field whose direction changes continuously around the magnet.",
+     "The field magnetizes each nearby iron filing by encouraging some of its domains to align.",
+     "A misaligned filing experiences a torque that rotates its induced magnetic moment toward the local field direction.",
+     "Neighboring filings attract end-to-end and form short chains, making the invisible direction field easier to see.",
+     "More chains gather near the poles because the field gradient and strength are greater there, while the pattern spreads out with distance."
+    ],
+    "equations": [
+     {
+      "latex": "\\tau=\\mu B\\sin(\\theta)",
+      "meaning": "A magnetic dipole in a field experiences a torque that tends to align it with the field.",
+      "variables": [
+       {
+        "symbol": "\\tau",
+        "meaning": "Magnetic torque",
+        "unit": "N m"
+       },
+       {
+        "symbol": "\\mu",
+        "meaning": "Magnetic dipole moment",
+        "unit": "A m^2"
+       },
+       {
+        "symbol": "B",
+        "meaning": "Magnetic flux density",
+        "unit": "T"
+       },
+       {
+        "symbol": "\\theta",
+        "meaning": "Angle between the dipole and field",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Magnet strength and geometry",
+     "Distance from the magnet",
+     "Amount and size of the filings",
+     "Friction with the surface",
+     "Nearby magnetic materials",
+     "Orientation relative to Earth's field"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The density of filings is only a qualitative clue to field strength, not a calibrated measurement.",
+      "The two-dimensional surface pattern is a slice through a three-dimensional magnetic field."
+     ],
+     "alternative_interpretations": [
+      "Clumping caused by uneven sprinkling or surface vibration can locally distort the apparent field pattern."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Map the field with a compass",
+     "instruction": "Place a sheet of paper over a bar magnet and move a small compass through a grid of positions. Draw an arrow in the direction the needle points at each location.",
+     "safety_note": "Keep strong magnets away from medical implants, magnetic cards, and sensitive electronics."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/magnetic-field"
+ },
+ {
+  "id": "hose-rainbow",
+  "title": "A rainbow in garden mist",
+  "question": "How can tiny clear droplets separate white sunlight into a colored arc?",
+  "summary": "Refraction, dispersion, and internal reflection send different wavelengths back toward the observer at characteristic angles.",
+  "topic": "Light",
+  "image": "photos/hose-rainbow.webp",
+  "imageAlt": "Garden hose spraying fine mist that forms a bright rainbow arc in sunlight",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.62,
+    "y": 0.32
+   },
+   {
+    "x": 0.73,
+    "y": 0.58
+   },
+   null,
+   {
+    "x": 0.33,
+    "y": 0.42
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Each droplet bends sunlight, separates its colors, reflects light inside, and bends it again on exit. Many correctly positioned droplets send one selected color toward your eyes.",
+    "observations": [
+     "A colored arc appears only inside the sunlit water mist.",
+     "Red lies on the outside of the arc while blue-violet lies inside."
+    ],
+    "mechanism": [
+     "Sunlight refracts and spreads into colors when it enters a water droplet.",
+     "After reflecting inside and leaving the droplet, different colors return at slightly different angles and form the arc."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Angle between Sun, mist, and observer",
+     "Droplet size"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The illustration cannot measure droplet size or the exact angle from which the rainbow is viewed."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Find the rainbow angle",
+     "instruction": "Stand with the Sun behind you and spray a fine mist ahead. Move sideways and change the spray direction until the arc appears, then notice that it moves with your viewpoint.",
+     "safety_note": "Avoid looking at the Sun, keep water away from roads and electronics, and use a non-slip surface."
+    }
+   },
+   "balanced": {
+    "core_principle": "A spherical droplet refracts and disperses sunlight, internally reflects part of it, and refracts it again on exit. Rays cluster at characteristic deviation angles, so each color reaches the observer from a ring of correctly placed droplets.",
+    "observations": [
+     "The rainbow occupies the illuminated mist rather than the clear air around it.",
+     "Its color order runs from red outside to violet-blue inside.",
+     "The arc is visible from one observer position with the Sun behind that observer."
+    ],
+    "mechanism": [
+     "Sunlight bends as it enters water because the refractive index changes.",
+     "Different wavelengths bend by different amounts and begin to separate.",
+     "Part of the light reflects from the droplet's back surface.",
+     "A second refraction on exit sends red and violet toward the observer at slightly different angles, building the colored arc from many droplets."
+    ],
+    "equations": [
+     {
+      "latex": "n_1\\sin(\\theta_1)=n_2\\sin(\\theta_2)",
+      "meaning": "Snell's law describes the wavelength-dependent bending of light when it enters and leaves each water droplet.",
+      "variables": [
+       {
+        "symbol": "n_1, n_2",
+        "meaning": "Refractive indices of air and water",
+        "unit": null
+       },
+       {
+        "symbol": "\\theta_1",
+        "meaning": "Incident angle",
+        "unit": "degrees"
+       },
+       {
+        "symbol": "\\theta_2",
+        "meaning": "Refracted angle",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Observation angle",
+     "Droplet size",
+     "Sun height",
+     "Mist density"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The generated arc is brighter and more complete than many real hose rainbows.",
+      "A still image cannot reveal the exact Sun-observer-droplet geometry."
+     ],
+     "alternative_interpretations": [
+      "Camera lens flare can add colored bands, but it does not follow the same geometry within the mist."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Find the rainbow angle",
+     "instruction": "Stand with the Sun behind you and spray a fine mist ahead. Move sideways and change the spray direction until the arc appears, then notice that it moves with your viewpoint.",
+     "safety_note": "Avoid looking at the Sun, keep water away from roads and electronics, and use a non-slip surface."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Each spherical droplet refracts sunlight, disperses different wavelengths by slightly different amounts, reflects light inside, and refracts it again on exit. Many droplets send concentrated colors toward the observer at characteristic angles, creating a rainbow arc.",
+    "observations": [
+     "A short rainbow arc is visible across the mist near the sprinkler.",
+     "The arc shows warmer colors above a broad blue band.",
+     "The colored band stands out against the dark trunks and grass behind it.",
+     "A bright streak of spray crosses the left side of the colored band."
+    ],
+    "mechanism": [
+     "Sunlight enters a water droplet and bends because light travels at a different speed in water than in air.",
+     "Water's refractive index varies with wavelength, so violet light bends more than red light and the colors begin to separate.",
+     "Part of the light reflects from the back inner surface of the droplet.",
+     "The returning light refracts again as it exits into air, increasing the angular separation of colors.",
+     "For a primary rainbow, outgoing rays concentrate at slightly different angles from the direction opposite the Sun, with red farther out than violet.",
+     "Only droplets located at the correct angle between the Sun, observer, and antisolar direction contribute each visible point, so moving the observer changes which droplets form the arc."
+    ],
+    "equations": [
+     {
+      "latex": "n_1\\sin(\\theta_1)=n_2\\sin(\\theta_2)",
+      "meaning": "Snell's law describes the wavelength-dependent bending of light when it enters and leaves each water droplet.",
+      "variables": [
+       {
+        "symbol": "n_1, n_2",
+        "meaning": "Refractive indices of air and water",
+        "unit": null
+       },
+       {
+        "symbol": "\\theta_1",
+        "meaning": "Incident angle",
+        "unit": "degrees"
+       },
+       {
+        "symbol": "\\theta_2",
+        "meaning": "Refracted angle",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Sun-observer-droplet angle",
+     "Droplet size distribution",
+     "Sun height",
+     "Background brightness",
+     "Wavelength-dependent refractive index",
+     "Uniformity and density of the mist"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows only part of the arc, against a background with uneven brightness.",
+      "The scene cannot reveal droplet size or the exact observation angle needed to predict color intensity."
+     ],
+     "alternative_interpretations": [
+      "Lens flare can create colored bands in photographs, but it would not maintain the same geometry within the mist."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Find the rainbow angle",
+     "instruction": "Stand with the Sun behind you and spray a fine mist ahead. Move sideways and change the spray direction until the arc appears, then notice that it moves with your viewpoint.",
+     "safety_note": "Avoid looking at the Sun, keep water away from roads and electronics, and use a non-slip surface."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/hose-rainbow"
+ },
+ {
+  "id": "soda-nucleation",
+  "title": "Bubble streams in soda",
+  "question": "Why do bubbles keep starting from the same tiny spots in a fizzy drink?",
+  "summary": "Microscopic surface defects provide nucleation sites where supersaturated dissolved carbon dioxide can form stable bubbles.",
+  "topic": "Chemistry and life",
+  "image": "photos/soda-nucleation.webp",
+  "imageAlt": "Clear carbonated drink with vertical bubble streams rising from fixed points in the glass",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.66,
+    "y": 0.84
+   },
+   {
+    "x": 0.53,
+    "y": 0.3
+   },
+   {
+    "x": 0.6,
+    "y": 0.13
+   },
+   {
+    "x": 0.45,
+    "y": 0.86
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Opening the drink lowers the pressure, leaving more carbon dioxide dissolved than is stable. Tiny scratches or trapped gas pockets give that gas an easy place to start a bubble.",
+    "observations": [
+     "Bubbles rise repeatedly from the same fixed points on the glass.",
+     "They grow larger as they travel upward and burst at the surface."
+    ],
+    "mechanism": [
+     "The pressure drop makes the drink supersaturated with dissolved carbon dioxide.",
+     "Gas enters microscopic nuclei, grows into bubbles, and rises by buoyancy while the same sites begin the next bubbles."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Drink temperature",
+     "Number of nucleation sites"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image shows repeated bubble sites but cannot identify the microscopic defect at each one."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare two glass surfaces",
+     "instruction": "Pour equal amounts of the same freshly opened sparkling water into a very smooth clean glass and a glass with a few visible surface scratches. Compare where bubble streams begin.",
+     "safety_note": "Use intact drinking glasses and clean spills promptly. Do not deliberately scratch glassware for the experiment."
+    }
+   },
+   "balanced": {
+    "core_principle": "A pressure drop lowers the equilibrium solubility of carbon dioxide and leaves the drink supersaturated. Microscopic gas pockets at scratches or fibers reduce the energy barrier for nucleation, creating repeatable bubble streams.",
+    "observations": [
+     "Vertical bubble columns originate repeatedly from a few fixed surface points.",
+     "Bubbles increase in size during their ascent.",
+     "They gather briefly at the surface before bursting and releasing gas."
+    ],
+    "mechanism": [
+     "High bottling pressure originally dissolves extra carbon dioxide in the liquid.",
+     "Opening lowers the gas pressure above the drink and shifts the equilibrium concentration downward.",
+     "Trapped gas in tiny defects provides an existing interface where a stable bubble can begin.",
+     "Dissolved CO2 diffuses into the bubble; it grows and rises by buoyancy while the nucleation site repeats the cycle."
+    ],
+    "equations": [
+     {
+      "latex": "C=k_HP",
+      "meaning": "Henry's law states that the equilibrium concentration of dissolved gas is proportional to its partial pressure above the liquid.",
+      "variables": [
+       {
+        "symbol": "C",
+        "meaning": "Dissolved carbon-dioxide concentration",
+        "unit": "mol/L"
+       },
+       {
+        "symbol": "k_H",
+        "meaning": "Henry's-law constant for the liquid and temperature",
+        "unit": "mol/(L atm)"
+       },
+       {
+        "symbol": "P",
+        "meaning": "Carbon-dioxide partial pressure",
+        "unit": "atm"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Temperature",
+     "Initial carbonation pressure",
+     "Surface roughness",
+     "Time since opening"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The image cannot measure dissolved CO2 or identify each microscopic defect.",
+      "Bubble growth from diffusion cannot be separated from bubble merging in a still frame."
+     ],
+     "alternative_interpretations": [
+      "Some larger bubbles may form when smaller bubbles merge during the ascent."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare two glass surfaces",
+     "instruction": "Pour equal amounts of the same freshly opened sparkling water into a very smooth clean glass and a glass with a few visible surface scratches. Compare where bubble streams begin.",
+     "safety_note": "Use intact drinking glasses and clean spills promptly. Do not deliberately scratch glassware for the experiment."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Carbon dioxide is dissolved under pressure inside a sealed drink. After opening reduces the pressure, the liquid becomes supersaturated; microscopic scratches, fibers, or trapped gas pockets lower the energy barrier for a gas bubble to form and become stable.",
+    "observations": [
+     "Streams of bubbles repeatedly rise from a few fixed points on the inside of the glass.",
+     "Individual bubbles grow larger as they travel upward through the drink.",
+     "Bubbles collect briefly at the surface before bursting.",
+     "The liquid is transparent enough to reveal that bubbling begins at tiny surface defects rather than uniformly everywhere."
+    ],
+    "mechanism": [
+     "Bottling under high carbon-dioxide pressure drives more gas into solution according to Henry's law.",
+     "Opening the container lowers the gas pressure above the liquid, so the equilibrium dissolved concentration falls.",
+     "The drink temporarily retains more dissolved CO2 than is stable at the new pressure and becomes supersaturated.",
+     "Tiny gas pockets in scratches or fibers provide curved interfaces where molecules can join a bubble without creating an entirely new surface from nothing.",
+     "Dissolved CO2 diffuses into each stable nucleus, making the bubble grow; lower surrounding pressure during ascent can expand it further.",
+     "Buoyancy lifts the bubble to the surface, where it bursts and releases carbon dioxide to the air while the same nucleation site starts another bubble."
+    ],
+    "equations": [
+     {
+      "latex": "C=k_HP",
+      "meaning": "Henry's law states that the equilibrium concentration of dissolved gas is proportional to its partial pressure above the liquid.",
+      "variables": [
+       {
+        "symbol": "C",
+        "meaning": "Dissolved carbon-dioxide concentration",
+        "unit": "mol/L"
+       },
+       {
+        "symbol": "k_H",
+        "meaning": "Henry's-law constant for the liquid and temperature",
+        "unit": "mol/(L atm)"
+       },
+       {
+        "symbol": "P",
+        "meaning": "Carbon-dioxide partial pressure",
+        "unit": "atm"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Drink temperature",
+     "Carbon-dioxide pressure before opening",
+     "Number and shape of nucleation sites",
+     "Sugar and dissolved-solute concentration",
+     "Time since opening",
+     "Glass cleanliness and surface roughness"
+    ],
+    "uncertainty": {
+     "confidence": "high",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "The generated image cannot identify the exact nucleation defects or dissolved CO2 concentration.",
+      "Bubble growth combines diffusion, pressure change, and coalescence, which cannot be separated from one still image."
+     ],
+     "alternative_interpretations": [
+      "Some large bubbles may result from smaller bubbles merging rather than diffusion alone."
+     ]
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare two glass surfaces",
+     "instruction": "Pour equal amounts of the same freshly opened sparkling water into a very smooth clean glass and a glass with a few visible surface scratches. Compare where bubble streams begin.",
+     "safety_note": "Use intact drinking glasses and clean spills promptly. Do not deliberately scratch glassware for the experiment."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/soda-nucleation"
+ },
+ {
+  "id": "prism-spectrum",
+  "title": "Sunlight split through a prism",
+  "question": "Why does one beam of sunlight fan out into many colors?",
+  "summary": "A prism refracts different wavelengths by different amounts, spreading white light into a spectrum.",
+  "topic": "Light",
+  "image": "photos/prism-spectrum.webp",
+  "imageAlt": "A glass prism sending a rainbow spectrum across a dark surface",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.29,
+    "y": 0.62
+   },
+   {
+    "x": 0.6,
+    "y": 0.55
+   },
+   {
+    "x": 0.85,
+    "y": 0.32
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "A prism disperses white light because its refractive index changes slightly with wavelength, so each color bends by a different amount.",
+    "observations": [
+     "A narrow bright beam enters a transparent prism.",
+     "The outgoing light fans into a band of distinct colors."
+    ],
+    "mechanism": [
+     "The beam changes direction as it enters the glass.",
+     "Shorter wavelengths generally experience a larger refractive index in visible glass and deviate more than longer wavelengths."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Prism angle",
+     "Glass dispersion"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Rotate the prism",
+     "instruction": "Turn the prism slightly and watch the spectrum move and change width on the screen.",
+     "safety_note": "Never aim concentrated sunlight at eyes or flammable materials."
+    }
+   },
+   "balanced": {
+    "core_principle": "A prism disperses white light because its refractive index changes slightly with wavelength, so each color bends by a different amount. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "A narrow bright beam enters a transparent prism.",
+     "The outgoing light fans into a band of distinct colors.",
+     "The colors remain ordered across the projected spectrum."
+    ],
+    "mechanism": [
+     "The beam changes direction as it enters the glass.",
+     "Shorter wavelengths generally experience a larger refractive index in visible glass and deviate more than longer wavelengths.",
+     "A second boundary on the way out increases the angular separation, projecting a spread of colors.",
+     "The spectrum is a spatial sorting of wavelengths, not new light created by the prism."
+    ],
+    "equations": [
+     {
+      "latex": "n_1\\sin(\\theta_1)=n_2\\sin(\\theta_2)",
+      "meaning": "Snell's law relates the ray angle to the refractive indices at a boundary.",
+      "variables": [
+       {
+        "symbol": "n",
+        "meaning": "Refractive index",
+        "unit": null
+       },
+       {
+        "symbol": "\\theta",
+        "meaning": "Angle from the normal",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Prism angle",
+     "Glass dispersion",
+     "Beam width",
+     "Screen distance"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Rotate the prism",
+     "instruction": "Turn the prism slightly and watch the spectrum move and change width on the screen.",
+     "safety_note": "Never aim concentrated sunlight at eyes or flammable materials."
+    }
+   },
+   "in_depth": {
+    "core_principle": "A prism disperses white light because its refractive index changes slightly with wavelength, so each color bends by a different amount.",
+    "observations": [
+     "A narrow bright beam enters a transparent prism.",
+     "The outgoing light fans into a band of distinct colors.",
+     "The colors remain ordered across the projected spectrum."
+    ],
+    "mechanism": [
+     "The beam changes direction as it enters the glass.",
+     "Shorter wavelengths generally experience a larger refractive index in visible glass and deviate more than longer wavelengths.",
+     "A second boundary on the way out increases the angular separation, projecting a spread of colors.",
+     "The spectrum is a spatial sorting of wavelengths, not new light created by the prism."
+    ],
+    "equations": [
+     {
+      "latex": "n_1\\sin(\\theta_1)=n_2\\sin(\\theta_2)",
+      "meaning": "Snell's law relates the ray angle to the refractive indices at a boundary.",
+      "variables": [
+       {
+        "symbol": "n",
+        "meaning": "Refractive index",
+        "unit": null
+       },
+       {
+        "symbol": "\\theta",
+        "meaning": "Angle from the normal",
+        "unit": "degrees"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Prism angle",
+     "Glass dispersion",
+     "Beam width",
+     "Screen distance"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Rotate the prism",
+     "instruction": "Turn the prism slightly and watch the spectrum move and change width on the screen.",
+     "safety_note": "Never aim concentrated sunlight at eyes or flammable materials."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/prism-spectrum"
+ },
+ {
+  "id": "surface-tension-paperclip",
+  "title": "A paperclip riding surface tension",
+  "question": "How can a metal paperclip rest on water without sinking?",
+  "summary": "Surface tension lets the water surface support a light object when the surface is not pierced.",
+  "topic": "Water and heat",
+  "image": "photos/surface-tension-paperclip.webp",
+  "imageAlt": "A metal paperclip resting on the surface of still water",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.55,
+    "y": 0.62
+   },
+   {
+    "x": 0.42,
+    "y": 0.66
+   },
+   {
+    "x": 0.28,
+    "y": 0.58
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Cohesive forces at a water-air interface create surface tension that can support a light object when its weight is balanced by the deformed surface.",
+    "observations": [
+     "A paperclip lies across the water surface.",
+     "The surface appears slightly indented around the metal."
+    ],
+    "mechanism": [
+     "Water molecules attract one another, especially at the surface.",
+     "The clip bends the interface downward without immediately breaking it."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Clip mass",
+     "Contact angle"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare clean and soapy water",
+     "instruction": "Place identical clips on clean water and on water containing a tiny amount of dish soap, lowering each gently with tissue.",
+     "safety_note": "Use a stable surface and dry spills promptly."
+    }
+   },
+   "balanced": {
+    "core_principle": "Cohesive forces at a water-air interface create surface tension that can support a light object when its weight is balanced by the deformed surface. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "A paperclip lies across the water surface.",
+     "The surface appears slightly indented around the metal.",
+     "The water remains mostly still rather than splashing over the clip."
+    ],
+    "mechanism": [
+     "Water molecules attract one another, especially at the surface.",
+     "The clip bends the interface downward without immediately breaking it.",
+     "The surface-tension force has an upward component around the contact line.",
+     "If the surface is pierced or the load is too large, the clip sinks."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Clip mass",
+     "Contact angle",
+     "Surface cleanliness",
+     "Water disturbance"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare clean and soapy water",
+     "instruction": "Place identical clips on clean water and on water containing a tiny amount of dish soap, lowering each gently with tissue.",
+     "safety_note": "Use a stable surface and dry spills promptly."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Cohesive forces at a water-air interface create surface tension that can support a light object when its weight is balanced by the deformed surface.",
+    "observations": [
+     "A paperclip lies across the water surface.",
+     "The surface appears slightly indented around the metal.",
+     "The water remains mostly still rather than splashing over the clip."
+    ],
+    "mechanism": [
+     "Water molecules attract one another, especially at the surface.",
+     "The clip bends the interface downward without immediately breaking it.",
+     "The surface-tension force has an upward component around the contact line.",
+     "If the surface is pierced or the load is too large, the clip sinks."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Clip mass",
+     "Contact angle",
+     "Surface cleanliness",
+     "Water disturbance"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare clean and soapy water",
+     "instruction": "Place identical clips on clean water and on water containing a tiny amount of dish soap, lowering each gently with tissue.",
+     "safety_note": "Use a stable surface and dry spills promptly."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/surface-tension-paperclip"
+ },
+ {
+  "id": "capillary-color-bridge",
+  "title": "Color climbing through paper",
+  "question": "How can colored water travel upward through a paper towel?",
+  "summary": "Capillary action pulls water through tiny connected spaces in paper, even against gravity.",
+  "topic": "Water and heat",
+  "image": "photos/capillary-color-bridge.webp",
+  "imageAlt": "Colored water moving between cups along folded paper towels",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.22,
+    "y": 0.75
+   },
+   {
+    "x": 0.37,
+    "y": 0.38
+   },
+   {
+    "x": 0.66,
+    "y": 0.42
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Adhesion to paper fibers and surface tension draw water through narrow pores; gravity opposes the rise until the forces balance.",
+    "observations": [
+     "Colored liquid is visible in separated containers.",
+     "Wet paper bridges connect the containers."
+    ],
+    "mechanism": [
+     "Water wets the cellulose fibers and forms curved menisci in tiny gaps.",
+     "Adhesion pulls liquid along the fibers while cohesion drags neighboring molecules with it."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Paper pore size",
+     "Water volume"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Change the paper",
+     "instruction": "Repeat with a folded paper towel and a strip of printer paper. Compare how quickly each bridge becomes wet.",
+     "safety_note": "Protect the work surface from colored spills."
+    }
+   },
+   "balanced": {
+    "core_principle": "Adhesion to paper fibers and surface tension draw water through narrow pores; gravity opposes the rise until the forces balance. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Colored liquid is visible in separated containers.",
+     "Wet paper bridges connect the containers.",
+     "Color appears farther along the paper than the original liquid level."
+    ],
+    "mechanism": [
+     "Water wets the cellulose fibers and forms curved menisci in tiny gaps.",
+     "Adhesion pulls liquid along the fibers while cohesion drags neighboring molecules with it.",
+     "The connected pore network carries the liquid upward and across the bridge.",
+     "Dye molecules move with the water, making the path visible."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Paper pore size",
+     "Water volume",
+     "Bridge length",
+     "Evaporation rate"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Change the paper",
+     "instruction": "Repeat with a folded paper towel and a strip of printer paper. Compare how quickly each bridge becomes wet.",
+     "safety_note": "Protect the work surface from colored spills."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Adhesion to paper fibers and surface tension draw water through narrow pores; gravity opposes the rise until the forces balance.",
+    "observations": [
+     "Colored liquid is visible in separated containers.",
+     "Wet paper bridges connect the containers.",
+     "Color appears farther along the paper than the original liquid level."
+    ],
+    "mechanism": [
+     "Water wets the cellulose fibers and forms curved menisci in tiny gaps.",
+     "Adhesion pulls liquid along the fibers while cohesion drags neighboring molecules with it.",
+     "The connected pore network carries the liquid upward and across the bridge.",
+     "Dye molecules move with the water, making the path visible."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Paper pore size",
+     "Water volume",
+     "Bridge length",
+     "Evaporation rate"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Change the paper",
+     "instruction": "Repeat with a folded paper towel and a strip of printer paper. Compare how quickly each bridge becomes wet.",
+     "safety_note": "Protect the work surface from colored spills."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/capillary-color-bridge"
+ },
+ {
+  "id": "frost-dendrites",
+  "title": "Branching frost crystals",
+  "question": "Why does frost grow in delicate branching patterns?",
+  "summary": "Water vapor deposits as ice on a sufficiently cold surface, and diffusion and heat release help shape the branching crystals.",
+  "topic": "Water and heat",
+  "image": "photos/frost-dendrites.webp",
+  "imageAlt": "Pale, fern-like frost branches framing dark gaps on a window",
+  "kind": "real photo",
+  "credit": {
+   "title": "Fern Frost.JPG",
+   "author": "RonRochester",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fern_Frost.JPG",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pins": [
+   {
+    "x": 0.22,
+    "y": 0.35
+   },
+   {
+    "x": 0.75,
+    "y": 0.55
+   },
+   {
+    "x": 0.62,
+    "y": 0.75
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Frost crystals grow when water vapor deposits as ice; small protrusions collect vapor efficiently and amplify branching growth.",
+    "observations": [
+     "Pale frost spreads across much of the pane in a branching pattern.",
+     "Smaller arms extend from larger stems, especially along the edges of the patches."
+    ],
+    "mechanism": [
+     "Water vapor reaches a surface below the local frost point.",
+     "Molecules attach to an ice lattice and release latent heat."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Surface temperature",
+     "Humidity"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows the shape of the frost at one instant."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Watch a thaw",
+     "instruction": "Photograph the same frost patch as it warms and note which branches disappear first.",
+     "safety_note": "Avoid touching unknown icy surfaces and keep cameras dry."
+    }
+   },
+   "balanced": {
+    "core_principle": "Frost crystals grow when water vapor deposits as ice; small protrusions collect vapor efficiently and amplify branching growth. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Pale frost spreads across much of the pane in a branching pattern.",
+     "Smaller arms extend from larger stems, especially along the edges of the patches.",
+     "Dark gaps separate some of the neighboring patches."
+    ],
+    "mechanism": [
+     "Water vapor reaches a surface below the local frost point.",
+     "Molecules attach to an ice lattice and release latent heat.",
+     "Tips extend into vapor-rich space faster than recessed regions, creating dendrites.",
+     "Temperature gradients, airflow, and surface defects steer the final pattern."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Surface temperature",
+     "Humidity",
+     "Airflow",
+     "Surface texture"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows the shape of the frost at one instant.",
+      "The photo cannot establish the temperature, humidity, or growth history of the crystals."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Watch a thaw",
+     "instruction": "Photograph the same frost patch as it warms and note which branches disappear first.",
+     "safety_note": "Avoid touching unknown icy surfaces and keep cameras dry."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Frost crystals grow when water vapor deposits as ice; small protrusions collect vapor efficiently and amplify branching growth.",
+    "observations": [
+     "Pale frost spreads across much of the pane in a branching pattern.",
+     "Smaller arms extend from larger stems, especially along the edges of the patches.",
+     "Dark gaps separate some of the neighboring patches."
+    ],
+    "mechanism": [
+     "Water vapor reaches a surface below the local frost point.",
+     "Molecules attach to an ice lattice and release latent heat.",
+     "Tips extend into vapor-rich space faster than recessed regions, creating dendrites.",
+     "Temperature gradients, airflow, and surface defects steer the final pattern."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Surface temperature",
+     "Humidity",
+     "Airflow",
+     "Surface texture"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows the shape of the frost at one instant.",
+      "The photo cannot establish the temperature, humidity, or growth history of the crystals."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Watch a thaw",
+     "instruction": "Photograph the same frost patch as it warms and note which branches disappear first.",
+     "safety_note": "Avoid touching unknown icy surfaces and keep cameras dry."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/frost-dendrites"
+ },
+ {
+  "id": "tea-convection",
+  "title": "Convection curling through tea",
+  "question": "Why do warm currents make patterns inside a cup?",
+  "summary": "Temperature differences change density, so buoyancy moves warmer and cooler liquid in circulating currents.",
+  "topic": "Water and heat",
+  "image": "photos/tea-convection.webp",
+  "imageAlt": "Colored wisps curling through a warm cup of tea",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.33,
+    "y": 0.58
+   },
+   {
+    "x": 0.39,
+    "y": 0.44
+   },
+   {
+    "x": 0.38,
+    "y": 0.86
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Heating makes liquid expand slightly and become less dense; buoyancy then drives circulation that transports heat and dissolved color.",
+    "observations": [
+     "Colored wisps curve through the liquid rather than spreading as a straight front.",
+     "Some regions rise while others sink."
+    ],
+    "mechanism": [
+     "A warmer region gains thermal energy and becomes less dense than nearby liquid.",
+     "Buoyant warmer fluid rises while cooler, denser fluid moves downward to replace it."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Temperature difference",
+     "Cup shape"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare still and stirred tea",
+     "instruction": "Add the same drop of food coloring to warm water in two cups, leaving one still and gently stirring the other. Compare the patterns.",
+     "safety_note": "Use warm, not scalding, water and handle cups carefully."
+    }
+   },
+   "balanced": {
+    "core_principle": "Heating makes liquid expand slightly and become less dense; buoyancy then drives circulation that transports heat and dissolved color. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Colored wisps curve through the liquid rather than spreading as a straight front.",
+     "Some regions rise while others sink.",
+     "The pattern is strongest near a warm boundary."
+    ],
+    "mechanism": [
+     "A warmer region gains thermal energy and becomes less dense than nearby liquid.",
+     "Buoyant warmer fluid rises while cooler, denser fluid moves downward to replace it.",
+     "The circulation stretches dye into curling filaments.",
+     "Viscosity gradually damps the motion as temperatures even out."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Temperature difference",
+     "Cup shape",
+     "Viscosity",
+     "Dye concentration"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare still and stirred tea",
+     "instruction": "Add the same drop of food coloring to warm water in two cups, leaving one still and gently stirring the other. Compare the patterns.",
+     "safety_note": "Use warm, not scalding, water and handle cups carefully."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Heating makes liquid expand slightly and become less dense; buoyancy then drives circulation that transports heat and dissolved color.",
+    "observations": [
+     "Colored wisps curve through the liquid rather than spreading as a straight front.",
+     "Some regions rise while others sink.",
+     "The pattern is strongest near a warm boundary."
+    ],
+    "mechanism": [
+     "A warmer region gains thermal energy and becomes less dense than nearby liquid.",
+     "Buoyant warmer fluid rises while cooler, denser fluid moves downward to replace it.",
+     "The circulation stretches dye into curling filaments.",
+     "Viscosity gradually damps the motion as temperatures even out."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Temperature difference",
+     "Cup shape",
+     "Viscosity",
+     "Dye concentration"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Compare still and stirred tea",
+     "instruction": "Add the same drop of food coloring to warm water in two cups, leaving one still and gently stirring the other. Compare the patterns.",
+     "safety_note": "Use warm, not scalding, water and handle cups carefully."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/tea-convection"
+ },
+ {
+  "id": "tuning-fork-ripples",
+  "title": "Ripples from a tuning fork",
+  "question": "How can a vibration make waves visible on water?",
+  "summary": "A vibrating fork transfers periodic motion to the water, producing expanding surface waves.",
+  "topic": "Sound and motion",
+  "image": "photos/tuning-fork-ripples.webp",
+  "imageAlt": "A tuning fork touching water and making concentric ripples",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.67,
+    "y": 0.8
+   },
+   {
+    "x": 0.52,
+    "y": 0.8
+   },
+   {
+    "x": 0.86,
+    "y": 0.8
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Periodic motion at the surface creates waves that transport energy outward while the water mostly oscillates locally.",
+    "observations": [
+     "Concentric ripples spread from the fork's contact point.",
+     "The ripples are spaced at roughly repeated intervals."
+    ],
+    "mechanism": [
+     "The fork's prongs vibrate at a characteristic frequency.",
+     "Contact transfers vertical and horizontal motion to nearby water."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Fork frequency",
+     "Contact depth"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Count the crests",
+     "instruction": "Record a slow-motion clip and count how many crests pass a marked point in one second.",
+     "safety_note": "Keep electronics away from water and use a blunt, intact fork."
+    }
+   },
+   "balanced": {
+    "core_principle": "Periodic motion at the surface creates waves that transport energy outward while the water mostly oscillates locally. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Concentric ripples spread from the fork's contact point.",
+     "The ripples are spaced at roughly repeated intervals.",
+     "The water surface is otherwise comparatively calm."
+    ],
+    "mechanism": [
+     "The fork's prongs vibrate at a characteristic frequency.",
+     "Contact transfers vertical and horizontal motion to nearby water.",
+     "Each cycle launches a new disturbance, producing regularly spaced crests.",
+     "Viscosity and spreading reduce the wave amplitude with distance."
+    ],
+    "equations": [
+     {
+      "latex": "v=f\\lambda",
+      "meaning": "Wave speed equals frequency multiplied by wavelength in a given medium.",
+      "variables": [
+       {
+        "symbol": "v",
+        "meaning": "Wave speed",
+        "unit": "m/s"
+       },
+       {
+        "symbol": "f",
+        "meaning": "Frequency",
+        "unit": "Hz"
+       },
+       {
+        "symbol": "\\lambda",
+        "meaning": "Wavelength",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Fork frequency",
+     "Contact depth",
+     "Water depth",
+     "Surface tension"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Count the crests",
+     "instruction": "Record a slow-motion clip and count how many crests pass a marked point in one second.",
+     "safety_note": "Keep electronics away from water and use a blunt, intact fork."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Periodic motion at the surface creates waves that transport energy outward while the water mostly oscillates locally.",
+    "observations": [
+     "Concentric ripples spread from the fork's contact point.",
+     "The ripples are spaced at roughly repeated intervals.",
+     "The water surface is otherwise comparatively calm."
+    ],
+    "mechanism": [
+     "The fork's prongs vibrate at a characteristic frequency.",
+     "Contact transfers vertical and horizontal motion to nearby water.",
+     "Each cycle launches a new disturbance, producing regularly spaced crests.",
+     "Viscosity and spreading reduce the wave amplitude with distance."
+    ],
+    "equations": [
+     {
+      "latex": "v=f\\lambda",
+      "meaning": "Wave speed equals frequency multiplied by wavelength in a given medium.",
+      "variables": [
+       {
+        "symbol": "v",
+        "meaning": "Wave speed",
+        "unit": "m/s"
+       },
+       {
+        "symbol": "f",
+        "meaning": "Frequency",
+        "unit": "Hz"
+       },
+       {
+        "symbol": "\\lambda",
+        "meaning": "Wavelength",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Fork frequency",
+     "Contact depth",
+     "Water depth",
+     "Surface tension"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Count the crests",
+     "instruction": "Record a slow-motion clip and count how many crests pass a marked point in one second.",
+     "safety_note": "Keep electronics away from water and use a blunt, intact fork."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/tuning-fork-ripples"
+ },
+ {
+  "id": "ferrofluid-spikes",
+  "title": "Ferrofluid following a magnetic field",
+  "question": "Why does a dark liquid grow spikes near a magnet?",
+  "summary": "Magnetic forces pull a ferrofluid toward stronger fields while surface tension resists deformation, producing spikes.",
+  "topic": "Forces and fields",
+  "image": "photos/ferrofluid-spikes.webp",
+  "imageAlt": "Black ferrofluid forming sharp spikes around a magnet",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.37,
+    "y": 0.62
+   },
+   {
+    "x": 0.52,
+    "y": 0.46
+   },
+   {
+    "x": 0.5,
+    "y": 0.73
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Magnetic nanoparticles make the liquid move toward stronger fields; surface tension limits the shape and creates pointed peaks.",
+    "observations": [
+     "A dark liquid forms pointed peaks near a magnetic source.",
+     "The spikes point toward regions of stronger field."
+    ],
+    "mechanism": [
+     "The liquid contains tiny magnetically responsive particles suspended in a carrier fluid.",
+     "A field gradient creates a force that draws the fluid toward the magnet."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Field strength and gradient",
+     "Particle concentration"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Move the magnet",
+     "instruction": "Change the magnet's distance and photograph how the number and height of the peaks respond.",
+     "safety_note": "Use a sealed demonstration container and keep strong magnets away from electronics and implants."
+    }
+   },
+   "balanced": {
+    "core_principle": "Magnetic nanoparticles make the liquid move toward stronger fields; surface tension limits the shape and creates pointed peaks. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "A dark liquid forms pointed peaks near a magnetic source.",
+     "The spikes point toward regions of stronger field.",
+     "The liquid remains connected rather than breaking into separate drops."
+    ],
+    "mechanism": [
+     "The liquid contains tiny magnetically responsive particles suspended in a carrier fluid.",
+     "A field gradient creates a force that draws the fluid toward the magnet.",
+     "Magnetic stress deforms the surface while surface tension tries to minimize area.",
+     "The balance produces a repeated peak pattern known as the normal-field instability."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Field strength and gradient",
+     "Particle concentration",
+     "Viscosity",
+     "Surface tension"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Move the magnet",
+     "instruction": "Change the magnet's distance and photograph how the number and height of the peaks respond.",
+     "safety_note": "Use a sealed demonstration container and keep strong magnets away from electronics and implants."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Magnetic nanoparticles make the liquid move toward stronger fields; surface tension limits the shape and creates pointed peaks.",
+    "observations": [
+     "A dark liquid forms pointed peaks near a magnetic source.",
+     "The spikes point toward regions of stronger field.",
+     "The liquid remains connected rather than breaking into separate drops."
+    ],
+    "mechanism": [
+     "The liquid contains tiny magnetically responsive particles suspended in a carrier fluid.",
+     "A field gradient creates a force that draws the fluid toward the magnet.",
+     "Magnetic stress deforms the surface while surface tension tries to minimize area.",
+     "The balance produces a repeated peak pattern known as the normal-field instability."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Field strength and gradient",
+     "Particle concentration",
+     "Viscosity",
+     "Surface tension"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Move the magnet",
+     "instruction": "Change the magnet's distance and photograph how the number and height of the peaks respond.",
+     "safety_note": "Use a sealed demonstration container and keep strong magnets away from electronics and implants."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/ferrofluid-spikes"
+ },
+ {
+  "id": "chladni-sand-pattern",
+  "title": "Sound arranging sand",
+  "question": "Why does sand collect into lines on a vibrating plate?",
+  "summary": "At resonant frequencies, a plate forms standing-wave nodes where sand is shaken less and gathers.",
+  "topic": "Sound and motion",
+  "image": "photos/chladni-sand-pattern.webp",
+  "imageAlt": "Fine sand arranged in geometric nodal lines on a vibrating plate",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.47,
+    "y": 0.37
+   },
+   {
+    "x": 0.31,
+    "y": 0.47
+   },
+   null
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "A resonating plate develops standing-wave nodes and antinodes; grains migrate away from strongly moving regions and settle near nodes.",
+    "observations": [
+     "Sand forms crisp geometric lines on a plate.",
+     "Most grains avoid the open regions between the lines."
+    ],
+    "mechanism": [
+     "A driver excites the plate at a selected frequency.",
+     "Reflected waves interfere with incoming waves and create a standing pattern."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Driving frequency",
+     "Plate geometry"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Sweep the frequency",
+     "instruction": "Increase the driver frequency slowly and record the sequence of patterns that appear.",
+     "safety_note": "Secure the plate and protect hearing around loud equipment."
+    }
+   },
+   "balanced": {
+    "core_principle": "A resonating plate develops standing-wave nodes and antinodes; grains migrate away from strongly moving regions and settle near nodes. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Sand forms crisp geometric lines on a plate.",
+     "Most grains avoid the open regions between the lines.",
+     "The pattern changes when the vibration frequency changes."
+    ],
+    "mechanism": [
+     "A driver excites the plate at a selected frequency.",
+     "Reflected waves interfere with incoming waves and create a standing pattern.",
+     "The plate moves least along nodal lines and most near antinodes.",
+     "Repeated shaking moves grains toward the quieter nodal regions, revealing the mode shape."
+    ],
+    "equations": [
+     {
+      "latex": "f_n\\approx\\frac{n v}{2L}",
+      "meaning": "A simplified string-like relationship shows how mode frequency depends on wave speed and length; real plates require two-dimensional modes.",
+      "variables": [
+       {
+        "symbol": "f_n",
+        "meaning": "Mode frequency",
+        "unit": "Hz"
+       },
+       {
+        "symbol": "v",
+        "meaning": "Wave speed",
+        "unit": "m/s"
+       },
+       {
+        "symbol": "L",
+        "meaning": "Characteristic length",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Driving frequency",
+     "Plate geometry",
+     "Boundary clamping",
+     "Grain size"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Sweep the frequency",
+     "instruction": "Increase the driver frequency slowly and record the sequence of patterns that appear.",
+     "safety_note": "Secure the plate and protect hearing around loud equipment."
+    }
+   },
+   "in_depth": {
+    "core_principle": "A resonating plate develops standing-wave nodes and antinodes; grains migrate away from strongly moving regions and settle near nodes.",
+    "observations": [
+     "Sand forms crisp geometric lines on a plate.",
+     "Most grains avoid the open regions between the lines.",
+     "The pattern changes when the vibration frequency changes."
+    ],
+    "mechanism": [
+     "A driver excites the plate at a selected frequency.",
+     "Reflected waves interfere with incoming waves and create a standing pattern.",
+     "The plate moves least along nodal lines and most near antinodes.",
+     "Repeated shaking moves grains toward the quieter nodal regions, revealing the mode shape."
+    ],
+    "equations": [
+     {
+      "latex": "f_n\\approx\\frac{n v}{2L}",
+      "meaning": "A simplified string-like relationship shows how mode frequency depends on wave speed and length; real plates require two-dimensional modes.",
+      "variables": [
+       {
+        "symbol": "f_n",
+        "meaning": "Mode frequency",
+        "unit": "Hz"
+       },
+       {
+        "symbol": "v",
+        "meaning": "Wave speed",
+        "unit": "m/s"
+       },
+       {
+        "symbol": "L",
+        "meaning": "Characteristic length",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Driving frequency",
+     "Plate geometry",
+     "Boundary clamping",
+     "Grain size"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Sweep the frequency",
+     "instruction": "Increase the driver frequency slowly and record the sequence of patterns that appear.",
+     "safety_note": "Secure the plate and protect hearing around loud equipment."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/chladni-sand-pattern"
+ },
+ {
+  "id": "water-caustics",
+  "title": "Water bending sunlight",
+  "question": "Why do bright moving lines appear under rippling water?",
+  "summary": "Curved water surfaces refract and focus sunlight into shifting bright caustic patterns.",
+  "topic": "Light",
+  "image": "photos/water-caustics.webp",
+  "imageAlt": "Bright intersecting lines across a pale blue tiled pool floor",
+  "kind": "real photo",
+  "credit": {
+   "title": "Close-Up Photo of Swimming Pool",
+   "author": "Steven John Pascua",
+   "source": "Pexels",
+   "sourceUrl": "https://www.pexels.com/photo/close-up-photo-of-swimming-pool-4656645/",
+   "license": "Pexels License",
+   "licenseUrl": "https://www.pexels.com/license/"
+  },
+  "pins": [
+   {
+    "x": 0.5,
+    "y": 0.4
+   },
+   {
+    "x": 0.62,
+    "y": 0.62
+   },
+   {
+    "x": 0.25,
+    "y": 0.8
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Refraction through a changing curved surface concentrates some light rays and spreads others, creating bright caustics and dark gaps.",
+    "observations": [
+     "Bright, curved lines cross the tiled pool floor.",
+     "The lines meet and enclose darker patches of different sizes."
+    ],
+    "mechanism": [
+     "Sunlight enters the water and bends at the air-water boundary.",
+     "Ripples continuously change the local surface normal and therefore the ray direction."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Ripple wavelength",
+     "Sun angle"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph captures one arrangement of the bright bands."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Change the light angle",
+     "instruction": "Compare the pattern in morning and afternoon light or with a lamp held at different angles.",
+     "safety_note": "Avoid looking directly at the Sun and keep electrical lights away from water."
+    }
+   },
+   "balanced": {
+    "core_principle": "Refraction through a changing curved surface concentrates some light rays and spreads others, creating bright caustics and dark gaps. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Bright, curved lines cross the tiled pool floor.",
+     "The lines meet and enclose darker patches of different sizes.",
+     "Straight tile seams cut across several of the curved bands."
+    ],
+    "mechanism": [
+     "Sunlight enters the water and bends at the air-water boundary.",
+     "Ripples continuously change the local surface normal and therefore the ray direction.",
+     "Nearby rays can converge on the floor, increasing brightness along a caustic.",
+     "As the waves move, the focusing pattern sweeps across the surface."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Ripple wavelength",
+     "Sun angle",
+     "Water depth",
+     "Floor reflectivity"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph captures one arrangement of the bright bands.",
+      "The photo cannot establish the direction or speed of the ripples or the exact angle of the incoming light."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Change the light angle",
+     "instruction": "Compare the pattern in morning and afternoon light or with a lamp held at different angles.",
+     "safety_note": "Avoid looking directly at the Sun and keep electrical lights away from water."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Refraction through a changing curved surface concentrates some light rays and spreads others, creating bright caustics and dark gaps.",
+    "observations": [
+     "Bright, curved lines cross the tiled pool floor.",
+     "The lines meet and enclose darker patches of different sizes.",
+     "Straight tile seams cut across several of the curved bands."
+    ],
+    "mechanism": [
+     "Sunlight enters the water and bends at the air-water boundary.",
+     "Ripples continuously change the local surface normal and therefore the ray direction.",
+     "Nearby rays can converge on the floor, increasing brightness along a caustic.",
+     "As the waves move, the focusing pattern sweeps across the surface."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Ripple wavelength",
+     "Sun angle",
+     "Water depth",
+     "Floor reflectivity"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph captures one arrangement of the bright bands.",
+      "The photo cannot establish the direction or speed of the ripples or the exact angle of the incoming light."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Change the light angle",
+     "instruction": "Compare the pattern in morning and afternoon light or with a lamp held at different angles.",
+     "safety_note": "Avoid looking directly at the Sun and keep electrical lights away from water."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/water-caustics"
+ },
+ {
+  "id": "polarized-stress-colors",
+  "title": "Stress revealed by polarized light",
+  "question": "Why do clear plastic pieces show rainbow colors between polarizing filters?",
+  "summary": "Mechanical stress changes how some transparent materials delay different polarization components, creating interference colors.",
+  "topic": "Light",
+  "image": "photos/polarized-stress-colors.webp",
+  "imageAlt": "Transparent plastic under polarized light showing rainbow stress bands",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.41,
+    "y": 0.48
+   },
+   {
+    "x": 0.76,
+    "y": 0.82
+   },
+   null
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Stress can make an initially uniform transparent material birefringent, giving different polarization components different phase delays.",
+    "observations": [
+     "Colored bands appear inside an otherwise clear plastic shape.",
+     "The colors follow curved regions of the object."
+    ],
+    "mechanism": [
+     "The first polarizer selects a preferred orientation of the light field.",
+     "Stress changes the material's optical response along different directions."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Stress magnitude and direction",
+     "Material thickness"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Rotate the analyzer",
+     "instruction": "Rotate the second polarizer slowly and note which color bands brighten or fade.",
+     "safety_note": "Use undamaged plastic and avoid treating the color pattern as a structural safety test."
+    }
+   },
+   "balanced": {
+    "core_principle": "Stress can make an initially uniform transparent material birefringent, giving different polarization components different phase delays. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Colored bands appear inside an otherwise clear plastic shape.",
+     "The colors follow curved regions of the object.",
+     "The pattern changes with orientation between the filters."
+    ],
+    "mechanism": [
+     "The first polarizer selects a preferred orientation of the light field.",
+     "Stress changes the material's optical response along different directions.",
+     "The two polarization components accumulate different phases while crossing the sample.",
+     "The analyzer converts that phase difference into intensity and wavelength-dependent colors."
+    ],
+    "equations": [
+     {
+      "latex": "\\delta=\\frac{2\\pi}{\\lambda}\\,\\Delta n\\,t",
+      "meaning": "A simplified phase-delay relationship links birefringence and thickness to the color-producing phase difference.",
+      "variables": [
+       {
+        "symbol": "\\delta",
+        "meaning": "Phase difference",
+        "unit": "rad"
+       },
+       {
+        "symbol": "\\Delta n",
+        "meaning": "Difference in refractive index",
+        "unit": null
+       },
+       {
+        "symbol": "t",
+        "meaning": "Optical path thickness",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Stress magnitude and direction",
+     "Material thickness",
+     "Polarizer angle",
+     "Wavelength"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Rotate the analyzer",
+     "instruction": "Rotate the second polarizer slowly and note which color bands brighten or fade.",
+     "safety_note": "Use undamaged plastic and avoid treating the color pattern as a structural safety test."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Stress can make an initially uniform transparent material birefringent, giving different polarization components different phase delays.",
+    "observations": [
+     "Colored bands appear inside an otherwise clear plastic shape.",
+     "The colors follow curved regions of the object.",
+     "The pattern changes with orientation between the filters."
+    ],
+    "mechanism": [
+     "The first polarizer selects a preferred orientation of the light field.",
+     "Stress changes the material's optical response along different directions.",
+     "The two polarization components accumulate different phases while crossing the sample.",
+     "The analyzer converts that phase difference into intensity and wavelength-dependent colors."
+    ],
+    "equations": [
+     {
+      "latex": "\\delta=\\frac{2\\pi}{\\lambda}\\,\\Delta n\\,t",
+      "meaning": "A simplified phase-delay relationship links birefringence and thickness to the color-producing phase difference.",
+      "variables": [
+       {
+        "symbol": "\\delta",
+        "meaning": "Phase difference",
+        "unit": "rad"
+       },
+       {
+        "symbol": "\\Delta n",
+        "meaning": "Difference in refractive index",
+        "unit": null
+       },
+       {
+        "symbol": "t",
+        "meaning": "Optical path thickness",
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "hidden_variables": [
+     "Stress magnitude and direction",
+     "Material thickness",
+     "Polarizer angle",
+     "Wavelength"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Rotate the analyzer",
+     "instruction": "Rotate the second polarizer slowly and note which color bands brighten or fade.",
+     "safety_note": "Use undamaged plastic and avoid treating the color pattern as a structural safety test."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/polarized-stress-colors"
+ },
+ {
+  "id": "pendulum-wave",
+  "title": "Pendulums drawing a wave",
+  "question": "How can pendulums with no shared motion create a traveling wave?",
+  "summary": "Slightly different pendulum periods make the phases drift relative to one another, creating a moving visual envelope.",
+  "topic": "Sound and motion",
+  "image": "photos/pendulum-wave.webp",
+  "imageAlt": "A row of pendulums forming a wave-like pattern as they swing",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.26,
+    "y": 0.61
+   },
+   {
+    "x": 0.66,
+    "y": 0.48
+   },
+   null
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Superposed oscillators with nearby frequencies repeatedly move into and out of phase, producing a traveling-looking envelope without a material wave moving along the row.",
+    "observations": [
+     "Several pendulums swing in a row.",
+     "Their positions temporarily line up into a wave-like curve."
+    ],
+    "mechanism": [
+     "Each pendulum exchanges gravitational potential and kinetic energy as it swings.",
+     "Small length differences give the pendulums slightly different periods."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Pendulum length",
+     "Release angle"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Track one cycle",
+     "instruction": "Record the row from above and note how long it takes for the starting alignment to return.",
+     "safety_note": "Keep hands clear of swinging weights and secure the frame."
+    }
+   },
+   "balanced": {
+    "core_principle": "Superposed oscillators with nearby frequencies repeatedly move into and out of phase, producing a traveling-looking envelope without a material wave moving along the row. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Several pendulums swing in a row.",
+     "Their positions temporarily line up into a wave-like curve.",
+     "The alignment changes and later returns as the oscillators drift in phase."
+    ],
+    "mechanism": [
+     "Each pendulum exchanges gravitational potential and kinetic energy as it swings.",
+     "Small length differences give the pendulums slightly different periods.",
+     "Their phase differences accumulate, so neighboring bobs appear to form changing waves.",
+     "After enough cycles, the phases realign and the visual pattern repeats."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Pendulum length",
+     "Release angle",
+     "Damping",
+     "Timing between starts"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Track one cycle",
+     "instruction": "Record the row from above and note how long it takes for the starting alignment to return.",
+     "safety_note": "Keep hands clear of swinging weights and secure the frame."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Superposed oscillators with nearby frequencies repeatedly move into and out of phase, producing a traveling-looking envelope without a material wave moving along the row.",
+    "observations": [
+     "Several pendulums swing in a row.",
+     "Their positions temporarily line up into a wave-like curve.",
+     "The alignment changes and later returns as the oscillators drift in phase."
+    ],
+    "mechanism": [
+     "Each pendulum exchanges gravitational potential and kinetic energy as it swings.",
+     "Small length differences give the pendulums slightly different periods.",
+     "Their phase differences accumulate, so neighboring bobs appear to form changing waves.",
+     "After enough cycles, the phases realign and the visual pattern repeats."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Pendulum length",
+     "Release angle",
+     "Damping",
+     "Timing between starts"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Track one cycle",
+     "instruction": "Record the row from above and note how long it takes for the starting alignment to return.",
+     "safety_note": "Keep hands clear of swinging weights and secure the frame."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/pendulum-wave"
+ },
+ {
+  "id": "oil-water-density",
+  "title": "Oil and water separating",
+  "question": "Why do oil and water form separate layers instead of mixing?",
+  "summary": "Different molecular interactions and densities make oil and water immiscible, with the less-dense oil resting above water.",
+  "topic": "Water and heat",
+  "image": "photos/oil-water-density.webp",
+  "imageAlt": "Clear container showing a distinct oil layer floating above colored water",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.47,
+    "y": 0.56
+   },
+   {
+    "x": 0.62,
+    "y": 0.47
+   },
+   {
+    "x": 0.61,
+    "y": 0.65
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Water's polar molecules strongly attract one another, while nonpolar oil does not mix favorably with them; density then places oil above water at rest.",
+    "observations": [
+     "Two transparent liquids form a sharp horizontal boundary.",
+     "The upper layer is visibly less dense than the lower layer."
+    ],
+    "mechanism": [
+     "Water molecules form a hydrogen-bonded network.",
+     "Oil molecules interact more weakly with water than with one another, so mixing increases the system's free energy."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Temperature",
+     "Oil composition"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Add a little soap",
+     "instruction": "Shake equal oil-and-water samples with and without a drop of dish soap, then compare how long the cloudy mixture lasts.",
+     "safety_note": "Do not taste the mixture and clean spills promptly."
+    }
+   },
+   "balanced": {
+    "core_principle": "Water's polar molecules strongly attract one another, while nonpolar oil does not mix favorably with them; density then places oil above water at rest. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Two transparent liquids form a sharp horizontal boundary.",
+     "The upper layer is visibly less dense than the lower layer.",
+     "Small droplets may remain near the interface after mixing."
+    ],
+    "mechanism": [
+     "Water molecules form a hydrogen-bonded network.",
+     "Oil molecules interact more weakly with water than with one another, so mixing increases the system's free energy.",
+     "Shaking breaks each liquid into droplets temporarily.",
+     "The droplets coalesce and buoyancy restores the lower-density oil layer above the water."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Temperature",
+     "Oil composition",
+     "Salt or soap",
+     "Droplet size"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Add a little soap",
+     "instruction": "Shake equal oil-and-water samples with and without a drop of dish soap, then compare how long the cloudy mixture lasts.",
+     "safety_note": "Do not taste the mixture and clean spills promptly."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Water's polar molecules strongly attract one another, while nonpolar oil does not mix favorably with them; density then places oil above water at rest.",
+    "observations": [
+     "Two transparent liquids form a sharp horizontal boundary.",
+     "The upper layer is visibly less dense than the lower layer.",
+     "Small droplets may remain near the interface after mixing."
+    ],
+    "mechanism": [
+     "Water molecules form a hydrogen-bonded network.",
+     "Oil molecules interact more weakly with water than with one another, so mixing increases the system's free energy.",
+     "Shaking breaks each liquid into droplets temporarily.",
+     "The droplets coalesce and buoyancy restores the lower-density oil layer above the water."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Temperature",
+     "Oil composition",
+     "Salt or soap",
+     "Droplet size"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Add a little soap",
+     "instruction": "Shake equal oil-and-water samples with and without a drop of dish soap, then compare how long the cloudy mixture lasts.",
+     "safety_note": "Do not taste the mixture and clean spills promptly."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/oil-water-density"
+ },
+ {
+  "id": "cloud-chamber-tracks",
+  "title": "Particle tracks in a cloud chamber",
+  "question": "How can an invisible particle leave a visible line?",
+  "summary": "Charged particles ionize supersaturated vapor, causing droplets to condense along their paths.",
+  "topic": "Forces and fields",
+  "image": "photos/cloud-chamber-tracks.webp",
+  "imageAlt": "Fine white tracks crossing a dark cloud chamber",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.52,
+    "y": 0.3
+   },
+   {
+    "x": 0.42,
+    "y": 0.56
+   },
+   {
+    "x": 0.48,
+    "y": 0.8
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "A charged particle can ionize vapor molecules along its path; those ions seed droplets in a supersaturated chamber, revealing the trajectory.",
+    "observations": [
+     "Thin bright tracks cross a dark chamber volume.",
+     "Some tracks are straight while others curve or branch."
+    ],
+    "mechanism": [
+     "A cold chamber creates vapor that is close to condensing but lacks enough nuclei.",
+     "A passing charged particle knocks electrons from molecules and leaves ions behind."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Vapor composition",
+     "Temperature gradient"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Compare track shapes",
+     "instruction": "Watch a chamber safely from outside and compare long straight tracks with short dense tracks without trying to identify a particle from shape alone.",
+     "safety_note": "Use a commercially prepared demonstration and follow its radiation and chemical safety instructions."
+    }
+   },
+   "balanced": {
+    "core_principle": "A charged particle can ionize vapor molecules along its path; those ions seed droplets in a supersaturated chamber, revealing the trajectory. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Thin bright tracks cross a dark chamber volume.",
+     "Some tracks are straight while others curve or branch.",
+     "The tracks appear as transient vapor trails rather than solid wires."
+    ],
+    "mechanism": [
+     "A cold chamber creates vapor that is close to condensing but lacks enough nuclei.",
+     "A passing charged particle knocks electrons from molecules and leaves ions behind.",
+     "Vapor condenses preferentially around those ions, forming a visible line of droplets.",
+     "Track curvature and density can depend on charge, momentum, and energy loss, but one image cannot determine them uniquely."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Vapor composition",
+     "Temperature gradient",
+     "Particle energy",
+     "Lighting and exposure"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Compare track shapes",
+     "instruction": "Watch a chamber safely from outside and compare long straight tracks with short dense tracks without trying to identify a particle from shape alone.",
+     "safety_note": "Use a commercially prepared demonstration and follow its radiation and chemical safety instructions."
+    }
+   },
+   "in_depth": {
+    "core_principle": "A charged particle can ionize vapor molecules along its path; those ions seed droplets in a supersaturated chamber, revealing the trajectory.",
+    "observations": [
+     "Thin bright tracks cross a dark chamber volume.",
+     "Some tracks are straight while others curve or branch.",
+     "The tracks appear as transient vapor trails rather than solid wires."
+    ],
+    "mechanism": [
+     "A cold chamber creates vapor that is close to condensing but lacks enough nuclei.",
+     "A passing charged particle knocks electrons from molecules and leaves ions behind.",
+     "Vapor condenses preferentially around those ions, forming a visible line of droplets.",
+     "Track curvature and density can depend on charge, momentum, and energy loss, but one image cannot determine them uniquely."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Vapor composition",
+     "Temperature gradient",
+     "Particle energy",
+     "Lighting and exposure"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Compare track shapes",
+     "instruction": "Watch a chamber safely from outside and compare long straight tracks with short dense tracks without trying to identify a particle from shape alone.",
+     "safety_note": "Use a commercially prepared demonstration and follow its radiation and chemical safety instructions."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/cloud-chamber-tracks"
+ },
+ {
+  "id": "cold-glass-condensation",
+  "title": "Condensation gathering on cold glass",
+  "question": "Where do the droplets on a cold glass come from?",
+  "summary": "Water vapor from the surrounding air condenses when it touches a surface cooled below the local dew point.",
+  "topic": "Water and heat",
+  "image": "photos/cold-glass-condensation.webp",
+  "imageAlt": "Small droplets on the outside of a drinking glass with ice visible through it",
+  "kind": "real photo",
+  "credit": {
+   "title": "Water Droplets on Glass",
+   "author": "Maria Belen Levy",
+   "source": "Pexels",
+   "sourceUrl": "https://www.pexels.com/photo/water-droplets-on-glass-15701438/",
+   "license": "Pexels License",
+   "licenseUrl": "https://www.pexels.com/license/"
+  },
+  "pins": [
+   {
+    "x": 0.55,
+    "y": 0.25
+   },
+   {
+    "x": 0.55,
+    "y": 0.5
+   },
+   {
+    "x": 0.4,
+    "y": 0.75
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "When glass cools the nearby air to its dew point, water vapor can condense as liquid droplets on the surface.",
+    "observations": [
+     "Numerous small beads dot the glass wall below the rim.",
+     "The beads vary in size across the surface."
+    ],
+    "mechanism": [
+     "Warm humid air contacts the cold glass surface.",
+     "The adjacent air cools and reaches saturation."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Surface temperature",
+     "Relative humidity"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows where the beads are visible on the glass at one instant."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Compare room humidity",
+     "instruction": "Place equally cold glasses in two rooms with different humidity and compare the time until droplets appear.",
+     "safety_note": "Wipe water to prevent slips and keep glassware stable."
+    }
+   },
+   "balanced": {
+    "core_principle": "When glass cools the nearby air to its dew point, water vapor can condense as liquid droplets on the surface. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Numerous small beads dot the glass wall below the rim.",
+     "The beads vary in size across the surface.",
+     "Pale angular pieces of ice are visible through the lower part of the glass."
+    ],
+    "mechanism": [
+     "Warm humid air contacts the cold glass surface.",
+     "The adjacent air cools and reaches saturation.",
+     "Water molecules leave the vapor and join liquid nuclei on the surface.",
+     "Surface tension pulls the liquid into rounded beads that grow as more vapor arrives."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Surface temperature",
+     "Relative humidity",
+     "Air movement",
+     "Surface coating"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows where the beads are visible on the glass at one instant.",
+      "The photo cannot establish the temperature, humidity, or rate of condensation."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Compare room humidity",
+     "instruction": "Place equally cold glasses in two rooms with different humidity and compare the time until droplets appear.",
+     "safety_note": "Wipe water to prevent slips and keep glassware stable."
+    }
+   },
+   "in_depth": {
+    "core_principle": "When glass cools the nearby air to its dew point, water vapor can condense as liquid droplets on the surface.",
+    "observations": [
+     "Numerous small beads dot the glass wall below the rim.",
+     "The beads vary in size across the surface.",
+     "Pale angular pieces of ice are visible through the lower part of the glass."
+    ],
+    "mechanism": [
+     "Warm humid air contacts the cold glass surface.",
+     "The adjacent air cools and reaches saturation.",
+     "Water molecules leave the vapor and join liquid nuclei on the surface.",
+     "Surface tension pulls the liquid into rounded beads that grow as more vapor arrives."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Surface temperature",
+     "Relative humidity",
+     "Air movement",
+     "Surface coating"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [],
+     "limitations": [
+      "The photograph shows where the beads are visible on the glass at one instant.",
+      "The photo cannot establish the temperature, humidity, or rate of condensation."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "observation",
+     "title": "Compare room humidity",
+     "instruction": "Place equally cold glasses in two rooms with different humidity and compare the time until droplets appear.",
+     "safety_note": "Wipe water to prevent slips and keep glassware stable."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/cold-glass-condensation"
+ },
+ {
+  "id": "seedling-phototropism",
+  "title": "Seedlings turning toward light",
+  "question": "Why do young stems bend toward a window?",
+  "summary": "Uneven growth on the shaded side of a shoot bends the stem toward a light source.",
+  "topic": "Chemistry and life",
+  "image": "photos/seedling-phototropism.webp",
+  "imageAlt": "Young seedlings bending toward a bright window",
+  "kind": "generated illustration",
+  "credit": null,
+  "pins": [
+   {
+    "x": 0.72,
+    "y": 0.62
+   },
+   {
+    "x": 0.67,
+    "y": 0.45
+   },
+   {
+    "x": 0.88,
+    "y": 0.6
+   }
+  ],
+  "reports": {
+   "brief": {
+    "core_principle": "Light direction changes growth regulation in the shoot; auxin redistribution usually promotes more elongation on the shaded side, bending the stem toward light.",
+    "observations": [
+     "Several young stems lean toward one bright side of the scene.",
+     "Leaves and tips are oriented in the same general direction."
+    ],
+    "mechanism": [
+     "Light is detected near the shoot tip.",
+     "Signals redistribute growth regulators across the stem."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Light direction and intensity",
+     "Species and age"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Rotate the pot",
+     "instruction": "Mark the light-facing side of a seedling pot, rotate it a quarter turn each day, and photograph the direction of new growth.",
+     "safety_note": "Use a healthy plant, avoid intense heat, and do not damage roots."
+    }
+   },
+   "balanced": {
+    "core_principle": "Light direction changes growth regulation in the shoot; auxin redistribution usually promotes more elongation on the shaded side, bending the stem toward light. The pattern supports this mechanism, but not an exact numerical measurement.",
+    "observations": [
+     "Several young stems lean toward one bright side of the scene.",
+     "Leaves and tips are oriented in the same general direction.",
+     "The stems remain curved rather than snapping at one point."
+    ],
+    "mechanism": [
+     "Light is detected near the shoot tip.",
+     "Signals redistribute growth regulators across the stem.",
+     "Cells on the shaded side elongate more than cells on the lit side.",
+     "The unequal growth rate produces a gradual bend toward the light source."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Light direction and intensity",
+     "Species and age",
+     "Water availability",
+     "Gravity response"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Rotate the pot",
+     "instruction": "Mark the light-facing side of a seedling pot, rotate it a quarter turn each day, and photograph the direction of new growth.",
+     "safety_note": "Use a healthy plant, avoid intense heat, and do not damage roots."
+    }
+   },
+   "in_depth": {
+    "core_principle": "Light direction changes growth regulation in the shoot; auxin redistribution usually promotes more elongation on the shaded side, bending the stem toward light.",
+    "observations": [
+     "Several young stems lean toward one bright side of the scene.",
+     "Leaves and tips are oriented in the same general direction.",
+     "The stems remain curved rather than snapping at one point."
+    ],
+    "mechanism": [
+     "Light is detected near the shoot tip.",
+     "Signals redistribute growth regulators across the stem.",
+     "Cells on the shaded side elongate more than cells on the lit side.",
+     "The unequal growth rate produces a gradual bend toward the light source."
+    ],
+    "equations": [],
+    "hidden_variables": [
+     "Light direction and intensity",
+     "Species and age",
+     "Water availability",
+     "Gravity response"
+    ],
+    "uncertainty": {
+     "confidence": "medium",
+     "image_quality": "clear",
+     "quality_flags": [
+      "stylized_or_synthetic"
+     ],
+     "limitations": [
+      "This is a generated teaching illustration, not a calibrated measurement.",
+      "The image makes the pattern visible but cannot determine the exact materials, settings, or numerical values."
+     ],
+     "alternative_interpretations": []
+    },
+    "next_step": {
+     "kind": "safe_experiment",
+     "title": "Rotate the pot",
+     "instruction": "Mark the light-facing side of a seedling pot, rotate it a quarter turn each day, and photograph the direction of new growth.",
+     "safety_note": "Use a healthy plant, avoid intense heat, and do not damage roots."
+    }
+   }
+  },
+  "sampleUrl": "https://www.scilens.io/sample-reports/seedling-phototropism"
+ }
+]

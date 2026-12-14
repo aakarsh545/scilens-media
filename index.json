@@ -1,0 +1,973 @@
+{
+ "name": "SciLens media library",
+ "cdn": "https://cdn.jsdelivr.net/gh/aakarsh545/scilens-media@main/",
+ "raw": "https://raw.githubusercontent.com/aakarsh545/scilens-media/main/",
+ "sections": {
+  "app-screens": "Real screenshots of public SciLens pages (sample reports, depth tabs, Lab)",
+  "store": "Google Play store images (published)",
+  "brand": "Logo, icons, share image, brand board, font",
+  "posts": "Finished Instagram posts",
+  "photos": "Photos used by the 25 sample reports",
+  "video": "Brand videos"
+ },
+ "files": [
+  {
+   "path": "video/scilens-logo-reveal.mp4",
+   "section": "video",
+   "bytes": 3878705
+  },
+  {
+   "path": "posts/meet-scilens/caption.txt",
+   "section": "posts",
+   "bytes": 370
+  },
+  {
+   "path": "posts/meet-scilens/carousel-01.png",
+   "section": "posts",
+   "bytes": 1444862,
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "path": "posts/meet-scilens/carousel-02.png",
+   "section": "posts",
+   "bytes": 558236,
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "path": "posts/meet-scilens/carousel-03.png",
+   "section": "posts",
+   "bytes": 168976,
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "path": "posts/meet-scilens/carousel-04.png",
+   "section": "posts",
+   "bytes": 225884,
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "path": "posts/meet-scilens/carousel-05.png",
+   "section": "posts",
+   "bytes": 860935,
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "path": "posts/meet-scilens/carousel-06.png",
+   "section": "posts",
+   "bytes": 170945,
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "path": "posts/meet-scilens/carousel-07.png",
+   "section": "posts",
+   "bytes": 85814,
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "path": "posts/meet-scilens/reel-cover.png",
+   "section": "posts",
+   "bytes": 766673,
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "posts/meet-scilens/reel.mp4",
+   "section": "posts",
+   "bytes": 4586895
+  },
+  {
+   "path": "posts/meet-scilens/story.png",
+   "section": "posts",
+   "bytes": 737607,
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "brand/apple-touch-icon.png",
+   "section": "brand",
+   "bytes": 9440,
+   "width": 180,
+   "height": 180
+  },
+  {
+   "path": "brand/favicon.png",
+   "section": "brand",
+   "bytes": 19104,
+   "width": 256,
+   "height": 256
+  },
+  {
+   "path": "brand/icon-192.png",
+   "section": "brand",
+   "bytes": 8508,
+   "width": 192,
+   "height": 192
+  },
+  {
+   "path": "brand/icon-512.png",
+   "section": "brand",
+   "bytes": 23664,
+   "width": 512,
+   "height": 512
+  },
+  {
+   "path": "brand/identity-board.png",
+   "section": "brand",
+   "bytes": 637321,
+   "width": 1440,
+   "height": 1381
+  },
+  {
+   "path": "brand/logo-1024.png",
+   "section": "brand",
+   "bytes": 574407,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "brand/nunito-latin.woff2",
+   "section": "brand",
+   "bytes": 39152
+  },
+  {
+   "path": "brand/og-image.jpg",
+   "section": "brand",
+   "bytes": 98638,
+   "width": 1200,
+   "height": 640
+  },
+  {
+   "path": "brand/play-store-qr.svg",
+   "section": "brand",
+   "bytes": 7886
+  },
+  {
+   "path": "brand/scilens-logo.png",
+   "section": "brand",
+   "bytes": 22861,
+   "width": 128,
+   "height": 128
+  },
+  {
+   "path": "app-screens/caustics-clues.png",
+   "section": "app-screens",
+   "bytes": 65821,
+   "width": 1030,
+   "height": 605
+  },
+  {
+   "path": "app-screens/caustics-photo.png",
+   "section": "app-screens",
+   "bytes": 1607938,
+   "width": 950,
+   "height": 1298
+  },
+  {
+   "path": "app-screens/cold-report.png",
+   "section": "app-screens",
+   "bytes": 153642,
+   "width": 1030,
+   "height": 1300
+  },
+  {
+   "path": "app-screens/depth-balanced.png",
+   "section": "app-screens",
+   "bytes": 1483483,
+   "width": 950,
+   "height": 3344
+  },
+  {
+   "path": "app-screens/depth-brief.png",
+   "section": "app-screens",
+   "bytes": 1419319,
+   "width": 950,
+   "height": 2811
+  },
+  {
+   "path": "app-screens/depth-indepth.png",
+   "section": "app-screens",
+   "bytes": 1573212,
+   "width": 950,
+   "height": 3811
+  },
+  {
+   "path": "app-screens/experiments.png",
+   "section": "app-screens",
+   "bytes": 189317,
+   "width": 1030,
+   "height": 1630
+  },
+  {
+   "path": "app-screens/truss-photo.png",
+   "section": "app-screens",
+   "bytes": 609883,
+   "width": 950,
+   "height": 744
+  },
+  {
+   "path": "app-screens/truss-report.png",
+   "section": "app-screens",
+   "bytes": 204944,
+   "width": 1030,
+   "height": 1628
+  },
+  {
+   "path": "photos/apple-browning.webp",
+   "section": "photos",
+   "bytes": 59922,
+   "width": 1600,
+   "height": 901,
+   "sample": "why-cut-apples-turn-brown",
+   "title": "Why cut apples turn brown",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.86,
+     "y": 0.53
+    },
+    {
+     "x": 0.62,
+     "y": 0.52
+    },
+    {
+     "x": 0.19,
+     "y": 0.6
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/capillary-color-bridge.webp",
+   "section": "photos",
+   "bytes": 34594,
+   "width": 960,
+   "height": 540,
+   "sample": "capillary-color-bridge",
+   "title": "Color climbing through paper",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.22,
+     "y": 0.75
+    },
+    {
+     "x": 0.37,
+     "y": 0.38
+    },
+    {
+     "x": 0.66,
+     "y": 0.42
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/chladni-sand-pattern.webp",
+   "section": "photos",
+   "bytes": 59540,
+   "width": 960,
+   "height": 540,
+   "sample": "chladni-sand-pattern",
+   "title": "Sound arranging sand",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.47,
+     "y": 0.37
+    },
+    {
+     "x": 0.31,
+     "y": 0.47
+    },
+    null
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/cloud-chamber-tracks.webp",
+   "section": "photos",
+   "bytes": 28158,
+   "width": 960,
+   "height": 540,
+   "sample": "cloud-chamber-tracks",
+   "title": "Particle tracks in a cloud chamber",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.52,
+     "y": 0.3
+    },
+    {
+     "x": 0.42,
+     "y": 0.56
+    },
+    {
+     "x": 0.48,
+     "y": 0.8
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/cold-glass-condensation.webp",
+   "section": "photos",
+   "bytes": 188758,
+   "width": 1672,
+   "height": 2404,
+   "sample": "cold-glass-condensation",
+   "title": "Condensation gathering on cold glass",
+   "kind": "real photo",
+   "okForPosts": true,
+   "pins": [
+    {
+     "x": 0.55,
+     "y": 0.25
+    },
+    {
+     "x": 0.55,
+     "y": 0.5
+    },
+    {
+     "x": 0.4,
+     "y": 0.75
+    }
+   ],
+   "credit": {
+    "title": "Water Droplets on Glass",
+    "author": "Maria Belen Levy",
+    "source": "Pexels",
+    "sourceUrl": "https://www.pexels.com/photo/water-droplets-on-glass-15701438/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/"
+   }
+  },
+  {
+   "path": "photos/ferrofluid-spikes.webp",
+   "section": "photos",
+   "bytes": 33234,
+   "width": 960,
+   "height": 540,
+   "sample": "ferrofluid-spikes",
+   "title": "Ferrofluid following a magnetic field",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.37,
+     "y": 0.62
+    },
+    {
+     "x": 0.52,
+     "y": 0.46
+    },
+    {
+     "x": 0.5,
+     "y": 0.73
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/frost-dendrites.webp",
+   "section": "photos",
+   "bytes": 508776,
+   "width": 1672,
+   "height": 1111,
+   "sample": "frost-dendrites",
+   "title": "Branching frost crystals",
+   "kind": "real photo",
+   "okForPosts": true,
+   "pins": [
+    {
+     "x": 0.22,
+     "y": 0.35
+    },
+    {
+     "x": 0.75,
+     "y": 0.55
+    },
+    {
+     "x": 0.62,
+     "y": 0.75
+    }
+   ],
+   "credit": {
+    "title": "Fern Frost.JPG",
+    "author": "RonRochester",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fern_Frost.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  {
+   "path": "photos/hose-rainbow.webp",
+   "section": "photos",
+   "bytes": 254332,
+   "width": 1200,
+   "height": 676,
+   "sample": "hose-rainbow",
+   "title": "A rainbow in garden mist",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.62,
+     "y": 0.32
+    },
+    {
+     "x": 0.73,
+     "y": 0.58
+    },
+    null,
+    {
+     "x": 0.33,
+     "y": 0.42
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/leaf-transpiration.webp",
+   "section": "photos",
+   "bytes": 247806,
+   "width": 1672,
+   "height": 1115,
+   "sample": "how-leaves-pull-water-upward",
+   "title": "How leaves pull water upward",
+   "kind": "real photo",
+   "okForPosts": true,
+   "pins": [
+    {
+     "x": 0.56,
+     "y": 0.47
+    },
+    {
+     "x": 0.82,
+     "y": 0.38
+    },
+    {
+     "x": 0.3,
+     "y": 0.8
+    }
+   ],
+   "credit": {
+    "title": "Close-up of Green Leaf Showing Detailed Veins",
+    "author": "Michael Markhof",
+    "source": "Pexels",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-green-leaf-showing-detailed-veins-35976124/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/"
+   }
+  },
+  {
+   "path": "photos/magnetic-field.webp",
+   "section": "photos",
+   "bytes": 255254,
+   "width": 1095,
+   "height": 602,
+   "sample": "magnetic-field",
+   "title": "Iron maps a magnetic field",
+   "kind": "real photo",
+   "okForPosts": true,
+   "pins": [
+    {
+     "x": 0.75,
+     "y": 0.25
+    },
+    {
+     "x": 0.27,
+     "y": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.68
+    },
+    {
+     "x": 0.08,
+     "y": 0.88
+    }
+   ],
+   "credit": {
+    "title": "Bar-magnet-iron-filings max.jpg",
+    "author": "MikeRun, Vera Wurmsdobler",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "path": "photos/oil-water-density.webp",
+   "section": "photos",
+   "bytes": 24972,
+   "width": 960,
+   "height": 540,
+   "sample": "oil-water-density",
+   "title": "Oil and water separating",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.47,
+     "y": 0.56
+    },
+    {
+     "x": 0.62,
+     "y": 0.47
+    },
+    {
+     "x": 0.61,
+     "y": 0.65
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/pencil-refraction.webp",
+   "section": "photos",
+   "bytes": 38110,
+   "width": 1672,
+   "height": 941,
+   "sample": "pencil-refraction",
+   "title": "Why the pencil looks bent",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.245,
+     "y": 0.25
+    },
+    {
+     "x": 0.35,
+     "y": 0.58
+    },
+    {
+     "x": 0.29,
+     "y": 0.39
+    },
+    {
+     "x": 0.44,
+     "y": 0.7
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/pendulum-wave.webp",
+   "section": "photos",
+   "bytes": 23500,
+   "width": 960,
+   "height": 540,
+   "sample": "pendulum-wave",
+   "title": "Pendulums drawing a wave",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.26,
+     "y": 0.61
+    },
+    {
+     "x": 0.66,
+     "y": 0.48
+    },
+    null
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/polarized-stress-colors.webp",
+   "section": "photos",
+   "bytes": 45446,
+   "width": 960,
+   "height": 540,
+   "sample": "polarized-stress-colors",
+   "title": "Stress revealed by polarized light",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.41,
+     "y": 0.48
+    },
+    {
+     "x": 0.76,
+     "y": 0.82
+    },
+    null
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/prism-spectrum.webp",
+   "section": "photos",
+   "bytes": 20884,
+   "width": 960,
+   "height": 540,
+   "sample": "prism-spectrum",
+   "title": "Sunlight split through a prism",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.29,
+     "y": 0.62
+    },
+    {
+     "x": 0.6,
+     "y": 0.55
+    },
+    {
+     "x": 0.85,
+     "y": 0.32
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/salt-melting-ice.webp",
+   "section": "photos",
+   "bytes": 130648,
+   "width": 1672,
+   "height": 941,
+   "sample": "salt-melting-ice",
+   "title": "Salt makes ice melt",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.27,
+     "y": 0.22
+    },
+    {
+     "x": 0.22,
+     "y": 0.78
+    },
+    {
+     "x": 0.33,
+     "y": 0.48
+    },
+    null
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/seedling-phototropism.webp",
+   "section": "photos",
+   "bytes": 28600,
+   "width": 960,
+   "height": 540,
+   "sample": "seedling-phototropism",
+   "title": "Seedlings turning toward light",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.72,
+     "y": 0.62
+    },
+    {
+     "x": 0.67,
+     "y": 0.45
+    },
+    {
+     "x": 0.88,
+     "y": 0.6
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/soap-film-interference.webp",
+   "section": "photos",
+   "bytes": 81524,
+   "width": 1672,
+   "height": 1233,
+   "sample": "soap-film-interference",
+   "title": "Colors in a soap film",
+   "kind": "real photo",
+   "okForPosts": true,
+   "pins": [
+    {
+     "x": 0.38,
+     "y": 0.27
+    },
+    {
+     "x": 0.19,
+     "y": 0.27
+    },
+    {
+     "x": 0.35,
+     "y": 0.52
+    },
+    {
+     "x": 0.3,
+     "y": 0.64
+    }
+   ],
+   "credit": {
+    "title": "Reflection in a soap bubble edit.jpg",
+    "author": "Brocken Inaglory (edited by Alvesgaspar)",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflection_in_a_soap_bubble_edit.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "path": "photos/soda-nucleation.webp",
+   "section": "photos",
+   "bytes": 117038,
+   "width": 1672,
+   "height": 941,
+   "sample": "soda-nucleation",
+   "title": "Bubble streams in soda",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.66,
+     "y": 0.84
+    },
+    {
+     "x": 0.53,
+     "y": 0.3
+    },
+    {
+     "x": 0.6,
+     "y": 0.13
+    },
+    {
+     "x": 0.45,
+     "y": 0.86
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/static-balloon.webp",
+   "section": "photos",
+   "bytes": 48010,
+   "width": 1672,
+   "height": 941,
+   "sample": "static-balloon",
+   "title": "A balloon lifts paper",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.56,
+     "y": 0.62
+    },
+    null,
+    {
+     "x": 0.5,
+     "y": 0.46
+    },
+    {
+     "x": 0.61,
+     "y": 0.48
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/surface-tension-paperclip.webp",
+   "section": "photos",
+   "bytes": 16188,
+   "width": 960,
+   "height": 540,
+   "sample": "surface-tension-paperclip",
+   "title": "A paperclip riding surface tension",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.55,
+     "y": 0.62
+    },
+    {
+     "x": 0.42,
+     "y": 0.66
+    },
+    {
+     "x": 0.28,
+     "y": 0.58
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/tea-convection.webp",
+   "section": "photos",
+   "bytes": 27602,
+   "width": 960,
+   "height": 540,
+   "sample": "tea-convection",
+   "title": "Convection curling through tea",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.33,
+     "y": 0.58
+    },
+    {
+     "x": 0.39,
+     "y": 0.44
+    },
+    {
+     "x": 0.38,
+     "y": 0.86
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/truss-bridge.webp",
+   "section": "photos",
+   "bytes": 159006,
+   "width": 1672,
+   "height": 1115,
+   "sample": "why-truss-bridges-use-triangles",
+   "title": "Why truss bridges use triangles",
+   "kind": "real photo",
+   "okForPosts": true,
+   "pins": [
+    {
+     "x": 0.4,
+     "y": 0.36
+    },
+    {
+     "x": 0.24,
+     "y": 0.3
+    },
+    {
+     "x": 0.18,
+     "y": 0.52
+    }
+   ],
+   "credit": {
+    "title": "Impressive Steel Bridge Over River in Jiujiang",
+    "author": "Hao Liang",
+    "source": "Pexels",
+    "sourceUrl": "https://www.pexels.com/photo/impressive-steel-bridge-over-river-in-jiujiang-34216544/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/"
+   }
+  },
+  {
+   "path": "photos/tuning-fork-ripples.webp",
+   "section": "photos",
+   "bytes": 23760,
+   "width": 960,
+   "height": 540,
+   "sample": "tuning-fork-ripples",
+   "title": "Ripples from a tuning fork",
+   "kind": "generated illustration",
+   "okForPosts": false,
+   "pins": [
+    {
+     "x": 0.67,
+     "y": 0.8
+    },
+    {
+     "x": 0.52,
+     "y": 0.8
+    },
+    {
+     "x": 0.86,
+     "y": 0.8
+    }
+   ],
+   "credit": null
+  },
+  {
+   "path": "photos/water-caustics.webp",
+   "section": "photos",
+   "bytes": 295296,
+   "width": 1672,
+   "height": 2090,
+   "sample": "water-caustics",
+   "title": "Water bending sunlight",
+   "kind": "real photo",
+   "okForPosts": true,
+   "pins": [
+    {
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "x": 0.62,
+     "y": 0.62
+    },
+    {
+     "x": 0.25,
+     "y": 0.8
+    }
+   ],
+   "credit": {
+    "title": "Close-Up Photo of Swimming Pool",
+    "author": "Steven John Pascua",
+    "source": "Pexels",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-photo-of-swimming-pool-4656645/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/"
+   }
+  },
+  {
+   "path": "store/feature-graphic.png",
+   "section": "store",
+   "bytes": 556428,
+   "width": 1024,
+   "height": 500
+  },
+  {
+   "path": "store/phone-01-hero.png",
+   "section": "store",
+   "bytes": 728327,
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "store/phone-02-cold-glass.png",
+   "section": "store",
+   "bytes": 475442,
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "store/phone-03-pins.png",
+   "section": "store",
+   "bytes": 1046957,
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "store/phone-04-depth.png",
+   "section": "store",
+   "bytes": 1181690,
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "path": "store/phone-05-experiments.png",
+   "section": "store",
+   "bytes": 283535,
+   "width": 1080,
+   "height": 1920
+  }
+ ]
+}
